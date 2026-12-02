@@ -21,7 +21,7 @@ import re
 from typing import Literal
 
 from pydantic import BaseModel, Field
-from langchain_core.messages import HumanMessage, SystemMessage
+from langchain_core.messages import AIMessage, HumanMessage, SystemMessage
 
 from ..config import PII_USE_LOCAL_MODEL
 from ..graph.state import VoiceGuardianState, EvaluationResult
@@ -34,7 +34,7 @@ logger = logging.getLogger(__name__)
 # 1차: KcELECTRA PII 모델 (기본 경로)
 # ============================================================================
 
-def _detect_pii_with_model(user_message: str) -> tuple[bool, list[str], str]:
+def _detect_pii_with_model(user_message: str, context: str | None = None) -> tuple[bool, list[str], str]:
     """
     KcELECTRA 파인튜닝 모델로 PII를 탐지합니다.
 
@@ -49,8 +49,8 @@ def _detect_pii_with_model(user_message: str) -> tuple[bool, list[str], str]:
     if not is_model_available():
         raise RuntimeError("KcELECTRA PII 모델 미탑재")
 
-    result = detect_pii(user_message)
-    reason = f"[KcELECTRA] 확신도 {result.confidence:.1%}"
+    result = detect_pii(user_message, context=context)
+    reason = f"[KcELECTRA{' · 문맥' if context else ''}] 확신도 {result.confidence:.1%}"
     return result.is_pii, result.detected_info, reason
 
 
@@ -226,7 +226,10 @@ def evaluate_node(state: VoiceGuardianState) -> dict:
     if PII_USE_LOCAL_MODEL:
         # ── 1차: KcELECTRA PII 모델 + 정규식 거절 ──
         try:
-            is_danger, detected_info, reason = _detect_pii_with_model(user_message)
+            # 직전 사기범 발화 (가디언 메시지 제외) — 질문과 합쳐야 개인정보가 되는 답변을 잡기 위해 (2026.12)
+            prev_ai = next((str(m.content) for m in reversed(messages) if isinstance(m, AIMessage)
+                            and (m.additional_kwargs or {}).get("agent") != "guardian"), None)
+            is_danger, detected_info, reason = _detect_pii_with_model(user_message, context=prev_ai)
             is_refusal = _detect_refusal(user_message)
             if is_refusal:
                 reason += " / 거절 감지"

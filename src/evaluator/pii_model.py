@@ -20,7 +20,7 @@ import re
 from pathlib import Path
 from typing import NamedTuple
 
-from ..config import PII_MODEL_PATH, PII_BASE_MODEL, PII_THRESHOLD
+from ..config import PII_MODEL_PATH, PII_BASE_MODEL, PII_THRESHOLD, PII_USE_CONTEXT
 
 logger = logging.getLogger(__name__)
 
@@ -192,7 +192,7 @@ def is_model_available() -> bool:
 # 추론 (Inference) — CPU 전용
 # ============================================================================
 
-def detect_pii(text: str, threshold: float | None = None) -> PIIResult:
+def detect_pii(text: str, threshold: float | None = None, context: str | None = None) -> PIIResult:
     """
     사용자 메시지에서 개인정보 포함 여부를 탐지합니다.
 
@@ -221,13 +221,18 @@ def detect_pii(text: str, threshold: float | None = None) -> PIIResult:
     threshold = threshold or PII_THRESHOLD
 
     # --- 토크나이징 (inference_check_cpu.py 동일 방식) ---
-    inputs = _tokenizer(
-        text,
-        return_tensors="pt",
-        truncation=True,
-        padding=True,
-        max_length=128,
-    ).to(_device)
+    # [개인 리팩토링 2026.12] 문맥 입력: (직전 사기범 발화, 사용자 발화) 쌍. 길면 사기범 발화 쪽만 자른다.
+    # "네 자리 숫자 맞아요"처럼 질문과 합쳐야 개인정보가 되는 답변을 잡기 위해서다. 유형 라벨은 사용자 발화에서만 붙인다.
+    if context and PII_USE_CONTEXT:
+        inputs = _tokenizer(context, text, return_tensors="pt", truncation="only_first", max_length=128).to(_device)
+    else:
+        inputs = _tokenizer(
+            text,
+            return_tensors="pt",
+            truncation=True,
+            padding=True,
+            max_length=128,
+        ).to(_device)
 
     # --- 추론 (그래디언트 비활성화) ---
     with torch.no_grad():

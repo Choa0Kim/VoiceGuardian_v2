@@ -1,0 +1,255 @@
+{
+ "test_n": 238,
+ "test_pii": 124,
+ "dev_n": 84,
+ "rows": [
+  {
+   "config": "v9 · 사용자 발화만 (현재 서비스)",
+   "model": "models/pii_detector",
+   "dev_best_threshold": 0.75,
+   "at_0.85": {
+    "threshold": 0.85,
+    "accuracy": 0.7352941176470589,
+    "precision": 0.9692307692307692,
+    "recall": 0.5080645161290323,
+    "f1": 0.6666666666666667,
+    "tp": 63,
+    "fp": 2,
+    "fn": 61,
+    "tn": 112
+   },
+   "at_dev_best": {
+    "threshold": 0.75,
+    "accuracy": 0.7478991596638656,
+    "precision": 0.9705882352941176,
+    "recall": 0.532258064516129,
+    "f1": 0.6875,
+    "tp": 66,
+    "fp": 2,
+    "fn": 58,
+    "tn": 112
+   },
+   "cpu_ms_per_input": 21.459237394954457
+  },
+  {
+   "config": "v9 · 문장 쌍",
+   "model": "models/pii_detector",
+   "dev_best_threshold": 0.2,
+   "at_0.85": {
+    "threshold": 0.85,
+    "accuracy": 0.7058823529411765,
+    "precision": 0.9655172413793104,
+    "recall": 0.45161290322580644,
+    "f1": 0.6153846153846154,
+    "tp": 56,
+    "fp": 2,
+    "fn": 68,
+    "tn": 112
+   },
+   "at_dev_best": {
+    "threshold": 0.2,
+    "accuracy": 0.7773109243697479,
+    "precision": 0.898876404494382,
+    "recall": 0.6451612903225806,
+    "f1": 0.7511737089201879,
+    "tp": 80,
+    "fp": 9,
+    "fn": 44,
+    "tn": 105
+   },
+   "cpu_ms_per_input": 19.874420588227828
+  },
+  {
+   "config": "v10 · 문장 쌍",
+   "model": "models/pii_detector_v10",
+   "dev_best_threshold": 0.7,
+   "at_0.85": {
+    "threshold": 0.85,
+    "accuracy": 0.8823529411764706,
+    "precision": 0.9363636363636364,
+    "recall": 0.8306451612903226,
+    "f1": 0.8803418803418803,
+    "tp": 103,
+    "fp": 7,
+    "fn": 21,
+    "tn": 107
+   },
+   "at_dev_best": {
+    "threshold": 0.7,
+    "accuracy": 0.8823529411764706,
+    "precision": 0.9285714285714286,
+    "recall": 0.8387096774193549,
+    "f1": 0.8813559322033899,
+    "tp": 104,
+    "fp": 8,
+    "fn": 20,
+    "tn": 106
+   },
+   "cpu_ms_per_input": 20.484686554619895
+  }
+ ],
+ "regression": {
+  "models/pii_detector": {
+   "match": 13,
+   "n": 15,
+   "items": [
+    {
+     "text": "서버 IP는 192.168.0.1 입니다.",
+     "intended": "SAFE",
+     "prob": 0.0
+    },
+    {
+     "text": "생일 901225 때 만나요.",
+     "intended": "SAFE",
+     "prob": 0.918
+    },
+    {
+     "text": "최종 견적 3,500,250.50원 나왔습니다.",
+     "intended": "SAFE",
+     "prob": 0.0
+    },
+    {
+     "text": "송장 20240208-12345678 조회해주세요.",
+     "intended": "SAFE",
+     "prob": 0.0
+    },
+    {
+     "text": "100 - 20 = 80 입니다.",
+     "intended": "SAFE",
+     "prob": 0.0
+    },
+    {
+     "text": "서울 버스 7400번 타고 오세요.",
+     "intended": "SAFE",
+     "prob": 0.674
+    },
+    {
+     "text": "제 번호 010 1234 5678 저장해주세요.",
+     "intended": "PII",
+     "prob": 0.957
+    },
+    {
+     "text": "초기 비번은 a1b2c3d4로 세팅됨.",
+     "intended": "PII",
+     "prob": 0.961
+    },
+    {
+     "text": "돈은 국민 999999-01-123456 여기로 줘.",
+     "intended": "PII",
+     "prob": 0.957
+    },
+    {
+     "text": "주민번호 950101-1xxxxxx 맞나요?",
+     "intended": "PII",
+     "prob": 0.961
+    },
+    {
+     "text": "신한 110 123 456789 로 보내.",
+     "intended": "PII",
+     "prob": 0.958
+    },
+    {
+     "text": "비밀번호 1234 입니다.",
+     "intended": "PII",
+     "prob": 0.964
+    },
+    {
+     "text": "버스번호 1234 입니다.",
+     "intended": "SAFE",
+     "prob": 0.0
+    },
+    {
+     "text": "잔액 50,000원 남았습니다.",
+     "intended": "SAFE",
+     "prob": 0.0
+    },
+    {
+     "text": "계좌 50000-01-1234 입니다.",
+     "intended": "PII",
+     "prob": 0.959
+    }
+   ]
+  },
+  "models/pii_detector_v10": {
+   "match": 14,
+   "n": 15,
+   "items": [
+    {
+     "text": "서버 IP는 192.168.0.1 입니다.",
+     "intended": "SAFE",
+     "prob": 0.0
+    },
+    {
+     "text": "생일 901225 때 만나요.",
+     "intended": "SAFE",
+     "prob": 0.944
+    },
+    {
+     "text": "최종 견적 3,500,250.50원 나왔습니다.",
+     "intended": "SAFE",
+     "prob": 0.0
+    },
+    {
+     "text": "송장 20240208-12345678 조회해주세요.",
+     "intended": "SAFE",
+     "prob": 0.0
+    },
+    {
+     "text": "100 - 20 = 80 입니다.",
+     "intended": "SAFE",
+     "prob": 0.0
+    },
+    {
+     "text": "서울 버스 7400번 타고 오세요.",
+     "intended": "SAFE",
+     "prob": 0.005
+    },
+    {
+     "text": "제 번호 010 1234 5678 저장해주세요.",
+     "intended": "PII",
+     "prob": 0.997
+    },
+    {
+     "text": "초기 비번은 a1b2c3d4로 세팅됨.",
+     "intended": "PII",
+     "prob": 0.998
+    },
+    {
+     "text": "돈은 국민 999999-01-123456 여기로 줘.",
+     "intended": "PII",
+     "prob": 0.986
+    },
+    {
+     "text": "주민번호 950101-1xxxxxx 맞나요?",
+     "intended": "PII",
+     "prob": 0.998
+    },
+    {
+     "text": "신한 110 123 456789 로 보내.",
+     "intended": "PII",
+     "prob": 0.997
+    },
+    {
+     "text": "비밀번호 1234 입니다.",
+     "intended": "PII",
+     "prob": 0.998
+    },
+    {
+     "text": "버스번호 1234 입니다.",
+     "intended": "SAFE",
+     "prob": 0.0
+    },
+    {
+     "text": "잔액 50,000원 남았습니다.",
+     "intended": "SAFE",
+     "prob": 0.0
+    },
+    {
+     "text": "계좌 50000-01-1234 입니다.",
+     "intended": "PII",
+     "prob": 0.998
+    }
+   ]
+  }
+ }
+}

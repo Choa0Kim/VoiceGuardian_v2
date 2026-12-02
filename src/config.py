@@ -34,7 +34,9 @@ SUMMARY_INTERVAL = int(os.getenv("SUMMARY_INTERVAL", "5"))            # 장기 �
 # PII 탐지 모델 설정 (KcELECTRA 파인튜닝, CPU 전용)
 # ============================================================================
 PII_USE_LOCAL_MODEL = os.getenv("PII_USE_LOCAL_MODEL", "true").lower() == "true"  # false → LLM API 사용
-PII_MODEL_PATH = os.getenv("PII_MODEL_PATH", "models/pii_detector")
+# [개인 리팩토링 2026.12] v10(대화체 데이터로 이어 학습, 문장 쌍 입력)이 기본. v9를 쓰려면 PII_MODEL_PATH=models/pii_detector, PII_USE_CONTEXT=false
+PII_MODEL_PATH = os.getenv("PII_MODEL_PATH", "models/pii_detector_v10")
+PII_USE_CONTEXT = os.getenv("PII_USE_CONTEXT", "true").lower() == "true"  # (직전 사기범 발화, 사용자 발화) 쌍으로 판정
 PII_BASE_MODEL = os.getenv("PII_BASE_MODEL", "beomi/KcELECTRA-base-v2022")  # .pt 로드 시 베이스 아키텍처
 PII_THRESHOLD = float(os.getenv("PII_THRESHOLD", "0.85"))  # PII 판정 임계값 (0.0~1.0, 높을수록 보수적)
 

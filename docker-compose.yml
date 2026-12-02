@@ -11,7 +11,7 @@ services:
       OLLAMA_MODEL: ${OLLAMA_MODEL:-exaone3.5:7.8b}
       ROLEPLAY_VERSION: v2
       PII_USE_LOCAL_MODEL: "true"          # models/pii_detector가 없으면 LLM 판정으로 자동 대체
-      PII_MODEL_PATH: /app/models/pii_detector
+      PII_MODEL_PATH: /app/models/pii_detector_v10   # v9: /app/models/pii_detector + PII_USE_CONTEXT=false
       SESSION_DB_PATH: /data/sessions.sqlite
       CHROMA_V2_PATH: /data/chroma_v2
     extra_hosts:
