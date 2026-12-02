@@ -95,8 +95,21 @@ flowchart LR
 **서비스**
 - 서버 프로세스를 다시 띄운 뒤에도 같은 세션의 대화가 그대로 조회되고 다음 턴이 이어진다 (`eval/api/persistence_check.py`, 통과).
 - MCP 클라이언트(stdio)에서 `search_phishing_cases` 호출 확인 (`eval/api/mcp_check.py`).
+- `docker compose up`으로 API 컨테이너 실행(LLM은 호스트 Ollama), `docker compose restart api` 뒤에도 같은 세션이 이어짐 확인 (`eval/api/http_check.py`).
 - API 한 턴 전체(마스터 → 평가 → 롤플레이/가디언) 지연, exaone3.5:7.8b · RTX 4050 6GB: 팀 롤플레이 p50 14.6초 · p95 17.6초(12턴), v2 p50 16.9초 · p95 32.1초(10턴). v2의 p95는 v2에서만 발생한 가디언 개입 턴(긴 교육 메시지 생성)의 영향이 크고, 턴 수가 적어 단정하지 않는다 (`eval/api/latency.py`).
 - 출처가 달린 훈련 리포트 예시: [docs/sample_report.json](docs/sample_report.json)
+
+## 화면
+
+| 구조 전후 | 출처가 달린 훈련 리포트 |
+|---|---|
+| ![구조 전후](docs/screenshots/architecture.png) | ![훈련 리포트](docs/screenshots/report.png) |
+
+| API 문서 (/docs) | 롤플레이 결과표 |
+|---|---|
+| ![API 문서](docs/screenshots/api_docs.png) | ![롤플레이 결과](docs/screenshots/results_roleplay.png) |
+
+훈련 리포트 화면은 Docker 컨테이너에서 진행한 세션의 `GET /sessions/{id}/report` 응답([docs/sample_report.json](docs/sample_report.json))을 그대로 표시한 것이다.
 
 ## 4. 실행
 

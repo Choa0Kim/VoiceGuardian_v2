@@ -1,0 +1,5 @@
+# GitHub 언어 통계에서 학습 노트북 · 데이터는 문서로 취급 (저장소 언어가 Jupyter Notebook으로 보이지 않게)
+research/** linguist-documentation=true
+*.ipynb linguist-documentation=true
+Data/** linguist-vendored=true
+eval/**/results/** linguist-generated=true

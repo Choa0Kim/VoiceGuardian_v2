@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif;background:#f5f6f8;margin:0;padding:32px;color:#1f2328}
+.card{background:#fff;border-radius:14px;box-shadow:0 2px 10px rgba(0,0,0,.08);padding:28px 32px;max-width:1100px;margin:0 auto 20px}
+h1{font-size:24px;margin:0 0 6px} .sub{color:#6b7280;font-size:14px;margin-bottom:18px}
+h2{font-size:17px;margin:22px 0 10px;color:#374151}
+.tag{display:inline-block;background:#eef2ff;color:#3730a3;border-radius:999px;padding:3px 12px;font-size:13px;margin-right:6px}
+.guardian{background:#f0fdf4;border-left:4px solid #16a34a;padding:16px 20px;border-radius:8px;line-height:1.7;font-size:15px;white-space:pre-wrap}
+.src{padding:10px 0;border-bottom:1px solid #eee;font-size:14px} .src a{color:#2563eb;text-decoration:none}
+.turn{font-size:14px;line-height:1.6;margin:6px 0} .u{color:#374151} .a{color:#b91c1c}
+.foot{color:#9ca3af;font-size:12px;text-align:center;margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:10px 0} th,td{border:1px solid #e5e7eb;padding:6px 8px;text-align:center} th{background:#f3f4f6} td:first-child{text-align:left} .li{font-size:13px;margin:3px 0;color:#4b5563} p{font-size:14px}</style></head><body><div class="card" style="max-width:1500px"><h2>1. 뉴스 RAG 검색</h2>
+<p>판정: `eval/rag/data/labels.csv` (R1 기준, 192건) · 질문 24개 (6유형 × 4)</p>
+<table><tr><th>시스템</th><th>임베딩</th><th>hit@3</th><th>MRR@10</th><th>상위 3개 고유 사건 수</th><th>INST</th><th>CARD</th><th>LOAN</th><th>FAMILY</th><th>SMISH</th><th>INVEST</th></tr><tr><td>A 팀 인덱스 (30건 · 기사 통째)</td><td>all-MiniLM-L6-v2 (Chroma 기본)</td><td>0.29</td><td>0.24</td><td>2.08</td><td>0.00</td><td>0.00</td><td>0.00</td><td>0.75</td><td>0.00</td><td>1.00</td></tr><tr><td>B 같은 30건 · 임베딩만 교체</td><td>ko-sroberta-multitask</td><td>0.29</td><td>0.29</td><td>1.79</td><td>0.00</td><td>0.00</td><td>0.00</td><td>1.00</td><td>0.00</td><td>0.75</td></tr><tr><td>B 같은 30건 · 임베딩만 교체</td><td>bge-m3</td><td>0.33</td><td>0.33</td><td>1.33</td><td>0.00</td><td>0.00</td><td>0.00</td><td>1.00</td><td>0.00</td><td>1.00</td></tr><tr><td>C 86건 · 청킹 · 중복 묶기</td><td>ko-sroberta-multitask</td><td>0.46</td><td>0.43</td><td>2.17</td><td>0.75</td><td>0.00</td><td>0.00</td><td>1.00</td><td>0.00</td><td>1.00</td></tr><tr><td>C 86건 · 청킹 · 중복 묶기</td><td>bge-m3</td><td>0.50</td><td>0.48</td><td>2.42</td><td>1.00</td><td>0.00</td><td>0.00</td><td>1.00</td><td>0.00</td><td>1.00</td></tr><tr><td>D C + 유형별 새 기사 106건</td><td>ko-sroberta-multitask</td><td>0.96</td><td>0.95</td><td>2.79</td><td>1.00</td><td>0.75</td><td>1.00</td><td>1.00</td><td>1.00</td><td>1.00</td></tr><tr><td>D C + 유형별 새 기사 106건</td><td>bge-m3</td><td>0.92</td><td>0.91</td><td>2.83</td><td>1.00</td><td>0.75</td><td>1.00</td><td>1.00</td><td>1.00</td><td>0.75</td></tr></table>
+<p>유형별 칸은 그 유형 질문 4개의 hit@3이다. 카드 · 대출 · 택배 유형은 C까지 정답 기사가 말뭉치에 없었다.</p></div></body></html>
