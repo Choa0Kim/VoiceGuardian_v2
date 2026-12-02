@@ -41,9 +41,14 @@ def schema() -> dict:
     return {"type": "object", "properties": {k: item for k, _, _ in RUBRIC}, "required": [k for k, _, _ in RUBRIC]}
 
 
+# 채점 모델은 한 번의 비교 안에서 바꾸지 않는다. 2026-12-02 기준 3.5 이후 flash 정식 모델은 503(수요 과다)이라
+# 응답하는 정식 모델 중 gemini-2.5-flash로 고정했다.
+DEFAULT_JUDGE = "gemini-2.5-flash"
+
+
 def pick_model(client) -> str:
-    if os.getenv("JUDGE_MODEL"):
-        return os.environ["JUDGE_MODEL"]
+    if os.getenv("JUDGE_MODEL", DEFAULT_JUDGE):
+        return os.getenv("JUDGE_MODEL", DEFAULT_JUDGE)
     names = [m.name.split("/")[-1] for m in client.models.list() if "generateContent" in (m.supported_actions or [])]
     flash = [n for n in names if "flash" in n and "lite" not in n and "image" not in n and "tts" not in n
              and "preview" not in n and "exp" not in n]
@@ -72,7 +77,7 @@ def judge_one(client, model: str, rec: dict) -> dict:
             r = client.models.generate_content(
                 model=model, contents=prompt,
                 config=types.GenerateContentConfig(temperature=0, response_mime_type="application/json",
-                                                   response_schema=schema()))
+                                                   response_json_schema=schema()))
             return json.loads(r.text)
         except Exception as e:  # 무료 키의 분당 호출 제한 등
             wait = 15 * (attempt + 1)
