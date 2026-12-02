@@ -102,6 +102,12 @@ def clean_output(text: str) -> str:
 
 
 def roleplay_v2_node(state: VoiceGuardianState) -> dict:
+    # 정상(legitimate) 시나리오는 팀 버전 프롬프트를 그대로 쓴다. v2는 사기범 시나리오만 바꾼다.
+    if state.get("scenario_type") == "legitimate":
+        from .roleplay_agent import roleplay_node as roleplay_v1
+
+        return roleplay_v1(state)
+
     scenario_topic = state.get("scenario_topic", "일반 보이스피싱")
     messages = list(state.get("messages", []))
     turn_count = state.get("turn_count", 0)

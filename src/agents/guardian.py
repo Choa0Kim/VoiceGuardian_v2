@@ -187,8 +187,11 @@ def guardian_node(state: VoiceGuardianState) -> dict:
 
     # 뉴스 컨텍스트 — LINK 태그 치환을 위해 raw results가 필요하므로
     # utils/rag.py 래퍼 대신 voice_phishing_rag를 직접 호출합니다.
+    # [개인 리팩토링 2026.12] 롤플레이 v2가 실제로 참고한 기사가 있으면 그것을 인용한다.
+    # (따로 검색하면 사용자가 방금 겪은 수법과 다른 기사가 인용될 수 있다)
     try:
-        results = search_voice_phishing_cases(query=scenario_topic, top_k=2)
+        used_cases = state.get("rag_cases") or []
+        results = used_cases[:2] if used_cases else search_voice_phishing_cases(query=scenario_topic, top_k=2)
         news_context = format_rag_result_for_llm(results)
     except Exception as e:
         logger.warning("Guardian RAG 검색 실패: %s", e)
@@ -253,7 +256,7 @@ def guardian_node(state: VoiceGuardianState) -> dict:
     next_phase = "end" if is_session_end else "guardian"
 
     return {
-        "messages": [AIMessage(content=education_message)],
+        "messages": [AIMessage(content=education_message, additional_kwargs={"agent": "guardian"})],  # 리포트에서 가디언 메시지를 찾기 위한 표시 (2026.12)
         "current_phase": next_phase,
     }
 
