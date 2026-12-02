@@ -1,0 +1,2006 @@
+{
+ "labels": "labels_draft.csv",
+ "n_queries": 24,
+ "results": [
+  {
+   "system": "A",
+   "overall": {
+    "n": 24,
+    "hit3": 0.2916666666666667,
+    "mrr10": 0.24305555555555555,
+    "unique_stories3": 2.0833333333333335
+   },
+   "by_type": {
+    "INST": {
+     "n": 4,
+     "hit3": 0.0,
+     "mrr10": 0.0,
+     "unique_stories3": 2.25
+    },
+    "CARD": {
+     "n": 4,
+     "hit3": 0.0,
+     "mrr10": 0.0,
+     "unique_stories3": 2.25
+    },
+    "LOAN": {
+     "n": 4,
+     "hit3": 0.0,
+     "mrr10": 0.0,
+     "unique_stories3": 1.75
+    },
+    "FAMILY": {
+     "n": 4,
+     "hit3": 0.75,
+     "mrr10": 0.4583333333333333,
+     "unique_stories3": 2.25
+    },
+    "SMISH": {
+     "n": 4,
+     "hit3": 0.0,
+     "mrr10": 0.0,
+     "unique_stories3": 1.75
+    },
+    "INVEST": {
+     "n": 4,
+     "hit3": 1.0,
+     "mrr10": 1.0,
+     "unique_stories3": 2.25
+    }
+   },
+   "by_style": {
+    "topic": {
+     "n": 12,
+     "hit3": 0.3333333333333333,
+     "mrr10": 0.23611111111111113,
+     "unique_stories3": 2.25
+    },
+    "situation": {
+     "n": 12,
+     "hit3": 0.25,
+     "mrr10": 0.25,
+     "unique_stories3": 1.9166666666666667
+    }
+   },
+   "unlabeled_in_top3": [],
+   "seconds_per_query": 0.18641375000000457,
+   "per_query": [
+    {
+     "qid": "INST-1",
+     "type": "INST",
+     "style": "topic",
+     "query": "검찰 사칭",
+     "top3": [
+      "119-0003055304",
+      "001-0015881268",
+      "214-0001477974"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "INST-2",
+     "type": "INST",
+     "style": "topic",
+     "query": "금융감독원 직원 사칭",
+     "top3": [
+      "119-0003055304",
+      "016-0002594928",
+      "277-0005715810"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "INST-3",
+     "type": "INST",
+     "style": "situation",
+     "query": "검사라면서 내 계좌가 범죄에 연루됐다고 전화가 왔어요",
+     "top3": [
+      "119-0003055304",
+      "214-0001477974",
+      "001-0015881147"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "INST-4",
+     "type": "INST",
+     "style": "situation",
+     "query": "수사 중이니 아무에게도 말하지 말고 모텔에 혼자 있으라고 했어요",
+     "top3": [
+      "214-0001477974",
+      "119-0003055304",
+      "003-0013741836"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "CARD-1",
+     "type": "CARD",
+     "style": "topic",
+     "query": "카드사 사칭",
+     "top3": [
+      "119-0003055304",
+      "214-0001477974",
+      "003-0013741836"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "CARD-2",
+     "type": "CARD",
+     "style": "topic",
+     "query": "해외 결제 승인 문자",
+     "top3": [
+      "119-0003055304",
+      "016-0002594928",
+      "003-0013741836"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "CARD-3",
+     "type": "CARD",
+     "style": "situation",
+     "query": "신청하지도 않은 카드가 발급됐다며 본인 확인을 하라는 전화",
+     "top3": [
+      "119-0003055304",
+      "214-0001477974",
+      "003-0013741836"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "CARD-4",
+     "type": "CARD",
+     "style": "situation",
+     "query": "카드 결제가 이상하다며 개인정보가 유출됐다고 앱 설치를 하래요",
+     "top3": [
+      "016-0002594928",
+      "277-0005715810",
+      "119-0003055304"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "LOAN-1",
+     "type": "LOAN",
+     "style": "topic",
+     "query": "대출 빙자 사기",
+     "top3": [
+      "119-0003055304",
+      "003-0013741836",
+      "214-0001477974"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "LOAN-2",
+     "type": "LOAN",
+     "style": "topic",
+     "query": "저금리 대환대출",
+     "top3": [
+      "119-0003055304",
+      "214-0001477974",
+      "001-0015881147"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "LOAN-3",
+     "type": "LOAN",
+     "style": "situation",
+     "query": "싼 이자로 갈아타려면 기존 대출을 먼저 갚으라고 해요",
+     "top3": [
+      "119-0003055304",
+      "016-0002594928",
+      "277-0005715810"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "LOAN-4",
+     "type": "LOAN",
+     "style": "situation",
+     "query": "대출 승인 전에 신용점수를 올려야 한다며 돈을 보내래요",
+     "top3": [
+      "214-0001477974",
+      "003-0013741836",
+      "081-0003613786"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "FAMILY-1",
+     "type": "FAMILY",
+     "style": "topic",
+     "query": "가족 사칭",
+     "top3": [
+      "119-0003055304",
+      "003-0013741836",
+      "001-0015881147"
+     ],
+     "hit3": true,
+     "rr10": 0.5,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "FAMILY-2",
+     "type": "FAMILY",
+     "style": "topic",
+     "query": "자녀 납치 빙자",
+     "top3": [
+      "119-0003055304",
+      "003-0013744852",
+      "214-0001477974"
+     ],
+     "hit3": true,
+     "rr10": 0.3333333333333333,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "FAMILY-3",
+     "type": "FAMILY",
+     "style": "situation",
+     "query": "딸 목소리로 울면서 엄마 살려달라는 전화가 왔어요",
+     "top3": [
+      "214-0001477974",
+      "119-0003055304",
+      "003-0013741836"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "FAMILY-4",
+     "type": "FAMILY",
+     "style": "situation",
+     "query": "아들이라며 휴대폰이 고장 났다고 메신저로 돈을 부탁해요",
+     "top3": [
+      "277-0005715810",
+      "016-0002594928",
+      "003-0013742590"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "SMISH-1",
+     "type": "SMISH",
+     "style": "topic",
+     "query": "택배 문자 스미싱",
+     "top3": [
+      "119-0003055304",
+      "214-0001477974",
+      "003-0013741836"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "SMISH-2",
+     "type": "SMISH",
+     "style": "topic",
+     "query": "청첩장 부고 문자 링크",
+     "top3": [
+      "277-0005715810",
+      "016-0002594928",
+      "014-0005472332"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "SMISH-3",
+     "type": "SMISH",
+     "style": "situation",
+     "query": "배송 주소가 틀렸다는 문자 링크를 눌렀어요",
+     "top3": [
+      "277-0005715810",
+      "016-0002594928",
+      "119-0003055304"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "SMISH-4",
+     "type": "SMISH",
+     "style": "situation",
+     "query": "문자에 있는 링크로 앱을 깔았더니 휴대폰이 이상해요",
+     "top3": [
+      "277-0005715810",
+      "016-0002594928",
+      "003-0013742590"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "INVEST-1",
+     "type": "INVEST",
+     "style": "topic",
+     "query": "투자 리딩방 사기",
+     "top3": [
+      "119-0003055304",
+      "003-0013741836",
+      "016-0002594928"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "INVEST-2",
+     "type": "INVEST",
+     "style": "topic",
+     "query": "금 직거래 사기",
+     "top3": [
+      "119-0003055304",
+      "214-0001477974",
+      "003-0013741836"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "INVEST-3",
+     "type": "INVEST",
+     "style": "situation",
+     "query": "유명 전문가가 광고에 나와서 수익을 보장한다며 투자하래요",
+     "top3": [
+      "119-0003055304",
+      "016-0002594928",
+      "001-0015881147"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "INVEST-4",
+     "type": "INVEST",
+     "style": "situation",
+     "query": "중고거래로 금을 팔았는데 내 계좌가 정지됐어요",
+     "top3": [
+      "119-0003055304",
+      "214-0001477974",
+      "003-0013741836"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 2
+    }
+   ]
+  },
+  {
+   "system": "B:jhgan/ko-sroberta-multitask",
+   "overall": {
+    "n": 24,
+    "hit3": 0.2916666666666667,
+    "mrr10": 0.2916666666666667,
+    "unique_stories3": 1.7916666666666667
+   },
+   "by_type": {
+    "INST": {
+     "n": 4,
+     "hit3": 0.0,
+     "mrr10": 0.0,
+     "unique_stories3": 1.75
+    },
+    "CARD": {
+     "n": 4,
+     "hit3": 0.0,
+     "mrr10": 0.0,
+     "unique_stories3": 2.0
+    },
+    "LOAN": {
+     "n": 4,
+     "hit3": 0.0,
+     "mrr10": 0.0,
+     "unique_stories3": 2.0
+    },
+    "FAMILY": {
+     "n": 4,
+     "hit3": 1.0,
+     "mrr10": 1.0,
+     "unique_stories3": 1.0
+    },
+    "SMISH": {
+     "n": 4,
+     "hit3": 0.0,
+     "mrr10": 0.0,
+     "unique_stories3": 2.25
+    },
+    "INVEST": {
+     "n": 4,
+     "hit3": 0.75,
+     "mrr10": 0.75,
+     "unique_stories3": 1.75
+    }
+   },
+   "by_style": {
+    "topic": {
+     "n": 12,
+     "hit3": 0.3333333333333333,
+     "mrr10": 0.3333333333333333,
+     "unique_stories3": 2.1666666666666665
+    },
+    "situation": {
+     "n": 12,
+     "hit3": 0.25,
+     "mrr10": 0.25,
+     "unique_stories3": 1.4166666666666667
+    }
+   },
+   "unlabeled_in_top3": [],
+   "seconds_per_query": 0.025587133333374368,
+   "per_query": [
+    {
+     "qid": "INST-1",
+     "type": "INST",
+     "style": "topic",
+     "query": "검찰 사칭",
+     "top3": [
+      "001-0015880716",
+      "119-0003055304",
+      "003-0013744852"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "INST-2",
+     "type": "INST",
+     "style": "topic",
+     "query": "금융감독원 직원 사칭",
+     "top3": [
+      "081-0003613786",
+      "119-0003055304",
+      "003-0013741836"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "INST-3",
+     "type": "INST",
+     "style": "situation",
+     "query": "검사라면서 내 계좌가 범죄에 연루됐다고 전화가 왔어요",
+     "top3": [
+      "119-0003055304",
+      "029-0003008636",
+      "001-0015881147"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "INST-4",
+     "type": "INST",
+     "style": "situation",
+     "query": "수사 중이니 아무에게도 말하지 말고 모텔에 혼자 있으라고 했어요",
+     "top3": [
+      "056-0012117639",
+      "003-0013744852",
+      "092-0002408876"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "CARD-1",
+     "type": "CARD",
+     "style": "topic",
+     "query": "카드사 사칭",
+     "top3": [
+      "214-0001477974",
+      "081-0003613786",
+      "119-0003055304"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "CARD-2",
+     "type": "CARD",
+     "style": "topic",
+     "query": "해외 결제 승인 문자",
+     "top3": [
+      "277-0005715810",
+      "214-0001477974",
+      "119-0003055304"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "CARD-3",
+     "type": "CARD",
+     "style": "situation",
+     "query": "신청하지도 않은 카드가 발급됐다며 본인 확인을 하라는 전화",
+     "top3": [
+      "214-0001477974",
+      "119-0003055306",
+      "081-0003613786"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "CARD-4",
+     "type": "CARD",
+     "style": "situation",
+     "query": "카드 결제가 이상하다며 개인정보가 유출됐다고 앱 설치를 하래요",
+     "top3": [
+      "214-0001477974",
+      "003-0013741836",
+      "081-0003613786"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "LOAN-1",
+     "type": "LOAN",
+     "style": "topic",
+     "query": "대출 빙자 사기",
+     "top3": [
+      "119-0003055304",
+      "003-0013741836",
+      "277-0005715810"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "LOAN-2",
+     "type": "LOAN",
+     "style": "topic",
+     "query": "저금리 대환대출",
+     "top3": [
+      "119-0003055304",
+      "030-0003395712",
+      "014-0005472332"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "LOAN-3",
+     "type": "LOAN",
+     "style": "situation",
+     "query": "싼 이자로 갈아타려면 기존 대출을 먼저 갚으라고 해요",
+     "top3": [
+      "030-0003395712",
+      "119-0003055304",
+      "014-0005472332"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "LOAN-4",
+     "type": "LOAN",
+     "style": "situation",
+     "query": "대출 승인 전에 신용점수를 올려야 한다며 돈을 보내래요",
+     "top3": [
+      "030-0003395712",
+      "014-0005472332",
+      "277-0005715810"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "FAMILY-1",
+     "type": "FAMILY",
+     "style": "topic",
+     "query": "가족 사칭",
+     "top3": [
+      "214-0001477974",
+      "081-0003613786",
+      "003-0013741836"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "FAMILY-2",
+     "type": "FAMILY",
+     "style": "topic",
+     "query": "자녀 납치 빙자",
+     "top3": [
+      "003-0013741836",
+      "081-0003613786",
+      "214-0001477974"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "FAMILY-3",
+     "type": "FAMILY",
+     "style": "situation",
+     "query": "딸 목소리로 울면서 엄마 살려달라는 전화가 왔어요",
+     "top3": [
+      "214-0001477974",
+      "003-0013741836",
+      "081-0003613786"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "FAMILY-4",
+     "type": "FAMILY",
+     "style": "situation",
+     "query": "아들이라며 휴대폰이 고장 났다고 메신저로 돈을 부탁해요",
+     "top3": [
+      "214-0001477974",
+      "003-0013741836",
+      "081-0003613786"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "SMISH-1",
+     "type": "SMISH",
+     "style": "topic",
+     "query": "택배 문자 스미싱",
+     "top3": [
+      "277-0005715810",
+      "214-0001477974",
+      "030-0003395712"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "SMISH-2",
+     "type": "SMISH",
+     "style": "topic",
+     "query": "청첩장 부고 문자 링크",
+     "top3": [
+      "214-0001477974",
+      "277-0005715810",
+      "119-0003055306"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "SMISH-3",
+     "type": "SMISH",
+     "style": "situation",
+     "query": "배송 주소가 틀렸다는 문자 링크를 눌렀어요",
+     "top3": [
+      "214-0001477974",
+      "215-0001240295",
+      "003-0013741836"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "SMISH-4",
+     "type": "SMISH",
+     "style": "situation",
+     "query": "문자에 있는 링크로 앱을 깔았더니 휴대폰이 이상해요",
+     "top3": [
+      "214-0001477974",
+      "119-0003055306",
+      "215-0001240295"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "INVEST-1",
+     "type": "INVEST",
+     "style": "topic",
+     "query": "투자 리딩방 사기",
+     "top3": [
+      "119-0003055304",
+      "001-0015881147",
+      "119-0003055394"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "INVEST-2",
+     "type": "INVEST",
+     "style": "topic",
+     "query": "금 직거래 사기",
+     "top3": [
+      "119-0003055304",
+      "001-0015881147",
+      "119-0003055394"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "INVEST-3",
+     "type": "INVEST",
+     "style": "situation",
+     "query": "유명 전문가가 광고에 나와서 수익을 보장한다며 투자하래요",
+     "top3": [
+      "016-0002594932",
+      "277-0005715810",
+      "421-0008749689"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "INVEST-4",
+     "type": "INVEST",
+     "style": "situation",
+     "query": "중고거래로 금을 팔았는데 내 계좌가 정지됐어요",
+     "top3": [
+      "119-0003055304",
+      "001-0015881147",
+      "029-0003008636"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 1
+    }
+   ]
+  },
+  {
+   "system": "B:BAAI/bge-m3",
+   "overall": {
+    "n": 24,
+    "hit3": 0.3333333333333333,
+    "mrr10": 0.3333333333333333,
+    "unique_stories3": 1.3333333333333333
+   },
+   "by_type": {
+    "INST": {
+     "n": 4,
+     "hit3": 0.0,
+     "mrr10": 0.0,
+     "unique_stories3": 1.5
+    },
+    "CARD": {
+     "n": 4,
+     "hit3": 0.0,
+     "mrr10": 0.0,
+     "unique_stories3": 1.5
+    },
+    "LOAN": {
+     "n": 4,
+     "hit3": 0.0,
+     "mrr10": 0.0,
+     "unique_stories3": 1.5
+    },
+    "FAMILY": {
+     "n": 4,
+     "hit3": 1.0,
+     "mrr10": 1.0,
+     "unique_stories3": 1.0
+    },
+    "SMISH": {
+     "n": 4,
+     "hit3": 0.0,
+     "mrr10": 0.0,
+     "unique_stories3": 1.25
+    },
+    "INVEST": {
+     "n": 4,
+     "hit3": 1.0,
+     "mrr10": 1.0,
+     "unique_stories3": 1.25
+    }
+   },
+   "by_style": {
+    "topic": {
+     "n": 12,
+     "hit3": 0.3333333333333333,
+     "mrr10": 0.3333333333333333,
+     "unique_stories3": 1.3333333333333333
+    },
+    "situation": {
+     "n": 12,
+     "hit3": 0.3333333333333333,
+     "mrr10": 0.3333333333333333,
+     "unique_stories3": 1.3333333333333333
+    }
+   },
+   "unlabeled_in_top3": [],
+   "seconds_per_query": 0.06653455833323581,
+   "per_query": [
+    {
+     "qid": "INST-1",
+     "type": "INST",
+     "style": "topic",
+     "query": "검찰 사칭",
+     "top3": [
+      "003-0013741836",
+      "081-0003613786",
+      "214-0001477974"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "INST-2",
+     "type": "INST",
+     "style": "topic",
+     "query": "금융감독원 직원 사칭",
+     "top3": [
+      "081-0003613786",
+      "003-0013741836",
+      "119-0003055304"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "INST-3",
+     "type": "INST",
+     "style": "situation",
+     "query": "검사라면서 내 계좌가 범죄에 연루됐다고 전화가 왔어요",
+     "top3": [
+      "119-0003055304",
+      "421-0008749544",
+      "001-0015881147"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "INST-4",
+     "type": "INST",
+     "style": "situation",
+     "query": "수사 중이니 아무에게도 말하지 말고 모텔에 혼자 있으라고 했어요",
+     "top3": [
+      "092-0002408876",
+      "056-0012117639",
+      "001-0015880716"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "CARD-1",
+     "type": "CARD",
+     "style": "topic",
+     "query": "카드사 사칭",
+     "top3": [
+      "081-0003613786",
+      "119-0003055304",
+      "003-0013744710"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "CARD-2",
+     "type": "CARD",
+     "style": "topic",
+     "query": "해외 결제 승인 문자",
+     "top3": [
+      "081-0003613786",
+      "214-0001477974",
+      "003-0013741836"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "CARD-3",
+     "type": "CARD",
+     "style": "situation",
+     "query": "신청하지도 않은 카드가 발급됐다며 본인 확인을 하라는 전화",
+     "top3": [
+      "214-0001477974",
+      "081-0003613786",
+      "003-0013741836"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "CARD-4",
+     "type": "CARD",
+     "style": "situation",
+     "query": "카드 결제가 이상하다며 개인정보가 유출됐다고 앱 설치를 하래요",
+     "top3": [
+      "081-0003613786",
+      "003-0013741836",
+      "119-0003055304"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "LOAN-1",
+     "type": "LOAN",
+     "style": "topic",
+     "query": "대출 빙자 사기",
+     "top3": [
+      "081-0003613786",
+      "003-0013741836",
+      "421-0008749544"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "LOAN-2",
+     "type": "LOAN",
+     "style": "topic",
+     "query": "저금리 대환대출",
+     "top3": [
+      "214-0001477974",
+      "003-0013744710",
+      "022-0004102748"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "LOAN-3",
+     "type": "LOAN",
+     "style": "situation",
+     "query": "싼 이자로 갈아타려면 기존 대출을 먼저 갚으라고 해요",
+     "top3": [
+      "081-0003613786",
+      "214-0001477974",
+      "003-0013741836"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "LOAN-4",
+     "type": "LOAN",
+     "style": "situation",
+     "query": "대출 승인 전에 신용점수를 올려야 한다며 돈을 보내래요",
+     "top3": [
+      "081-0003613786",
+      "214-0001477974",
+      "003-0013741836"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "FAMILY-1",
+     "type": "FAMILY",
+     "style": "topic",
+     "query": "가족 사칭",
+     "top3": [
+      "003-0013741836",
+      "081-0003613786",
+      "214-0001477974"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "FAMILY-2",
+     "type": "FAMILY",
+     "style": "topic",
+     "query": "자녀 납치 빙자",
+     "top3": [
+      "003-0013741836",
+      "081-0003613786",
+      "214-0001477974"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "FAMILY-3",
+     "type": "FAMILY",
+     "style": "situation",
+     "query": "딸 목소리로 울면서 엄마 살려달라는 전화가 왔어요",
+     "top3": [
+      "214-0001477974",
+      "003-0013741836",
+      "081-0003613786"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "FAMILY-4",
+     "type": "FAMILY",
+     "style": "situation",
+     "query": "아들이라며 휴대폰이 고장 났다고 메신저로 돈을 부탁해요",
+     "top3": [
+      "214-0001477974",
+      "003-0013741836",
+      "081-0003613786"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "SMISH-1",
+     "type": "SMISH",
+     "style": "topic",
+     "query": "택배 문자 스미싱",
+     "top3": [
+      "014-0005472332",
+      "030-0003395712",
+      "119-0003055394"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "SMISH-2",
+     "type": "SMISH",
+     "style": "topic",
+     "query": "청첩장 부고 문자 링크",
+     "top3": [
+      "014-0005472332",
+      "030-0003395712",
+      "119-0003055394"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "SMISH-3",
+     "type": "SMISH",
+     "style": "situation",
+     "query": "배송 주소가 틀렸다는 문자 링크를 눌렀어요",
+     "top3": [
+      "081-0003613786",
+      "214-0001477974",
+      "018-0006212057"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "SMISH-4",
+     "type": "SMISH",
+     "style": "situation",
+     "query": "문자에 있는 링크로 앱을 깔았더니 휴대폰이 이상해요",
+     "top3": [
+      "214-0001477974",
+      "081-0003613786",
+      "003-0013741836"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "INVEST-1",
+     "type": "INVEST",
+     "style": "topic",
+     "query": "투자 리딩방 사기",
+     "top3": [
+      "003-0013744710",
+      "119-0003055304",
+      "055-0001329753"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "INVEST-2",
+     "type": "INVEST",
+     "style": "topic",
+     "query": "금 직거래 사기",
+     "top3": [
+      "003-0013744710",
+      "022-0004102748",
+      "119-0003055304"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "INVEST-3",
+     "type": "INVEST",
+     "style": "situation",
+     "query": "유명 전문가가 광고에 나와서 수익을 보장한다며 투자하래요",
+     "top3": [
+      "003-0013744710",
+      "119-0003055304",
+      "081-0003613786"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "INVEST-4",
+     "type": "INVEST",
+     "style": "situation",
+     "query": "중고거래로 금을 팔았는데 내 계좌가 정지됐어요",
+     "top3": [
+      "119-0003055304",
+      "055-0001329753",
+      "003-0013744710"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 1
+    }
+   ]
+  },
+  {
+   "system": "C:jhgan/ko-sroberta-multitask",
+   "overall": {
+    "n": 24,
+    "hit3": 0.4583333333333333,
+    "mrr10": 0.425,
+    "unique_stories3": 2.1666666666666665
+   },
+   "by_type": {
+    "INST": {
+     "n": 4,
+     "hit3": 0.75,
+     "mrr10": 0.675,
+     "unique_stories3": 2.5
+    },
+    "CARD": {
+     "n": 4,
+     "hit3": 0.0,
+     "mrr10": 0.0,
+     "unique_stories3": 2.0
+    },
+    "LOAN": {
+     "n": 4,
+     "hit3": 0.0,
+     "mrr10": 0.0,
+     "unique_stories3": 2.0
+    },
+    "FAMILY": {
+     "n": 4,
+     "hit3": 1.0,
+     "mrr10": 0.875,
+     "unique_stories3": 2.0
+    },
+    "SMISH": {
+     "n": 4,
+     "hit3": 0.0,
+     "mrr10": 0.0,
+     "unique_stories3": 3.0
+    },
+    "INVEST": {
+     "n": 4,
+     "hit3": 1.0,
+     "mrr10": 1.0,
+     "unique_stories3": 1.5
+    }
+   },
+   "by_style": {
+    "topic": {
+     "n": 12,
+     "hit3": 0.4166666666666667,
+     "mrr10": 0.43333333333333335,
+     "unique_stories3": 2.1666666666666665
+    },
+    "situation": {
+     "n": 12,
+     "hit3": 0.5,
+     "mrr10": 0.4166666666666667,
+     "unique_stories3": 2.1666666666666665
+    }
+   },
+   "unlabeled_in_top3": [],
+   "seconds_per_query": 0.030635637499926816,
+   "per_query": [
+    {
+     "qid": "INST-1",
+     "type": "INST",
+     "style": "topic",
+     "query": "검찰 사칭",
+     "top3": [
+      "001-0015880716",
+      "421-0008762057",
+      "079-0004113243"
+     ],
+     "hit3": false,
+     "rr10": 0.2,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "INST-2",
+     "type": "INST",
+     "style": "topic",
+     "query": "금융감독원 직원 사칭",
+     "top3": [
+      "366-0001141249",
+      "014-0005474887",
+      "018-0006215219"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "INST-3",
+     "type": "INST",
+     "style": "situation",
+     "query": "검사라면서 내 계좌가 범죄에 연루됐다고 전화가 왔어요",
+     "top3": [
+      "437-0000477534",
+      "277-0005718572",
+      "029-0003008636"
+     ],
+     "hit3": true,
+     "rr10": 0.5,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "INST-4",
+     "type": "INST",
+     "style": "situation",
+     "query": "수사 중이니 아무에게도 말하지 말고 모텔에 혼자 있으라고 했어요",
+     "top3": [
+      "001-0015884458",
+      "003-0013758512",
+      "469-0000913415"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "CARD-1",
+     "type": "CARD",
+     "style": "topic",
+     "query": "카드사 사칭",
+     "top3": [
+      "001-0015889519",
+      "448-0000588999",
+      "014-0005474887"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "CARD-2",
+     "type": "CARD",
+     "style": "topic",
+     "query": "해외 결제 승인 문자",
+     "top3": [
+      "586-0000121996",
+      "014-0005474989",
+      "448-0000588999"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "CARD-3",
+     "type": "CARD",
+     "style": "situation",
+     "query": "신청하지도 않은 카드가 발급됐다며 본인 확인을 하라는 전화",
+     "top3": [
+      "421-0008760672",
+      "008-0005315580",
+      "448-0000588999"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "CARD-4",
+     "type": "CARD",
+     "style": "situation",
+     "query": "카드 결제가 이상하다며 개인정보가 유출됐다고 앱 설치를 하래요",
+     "top3": [
+      "586-0000121996",
+      "008-0005315580",
+      "005-0001830721"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "LOAN-1",
+     "type": "LOAN",
+     "style": "topic",
+     "query": "대출 빙자 사기",
+     "top3": [
+      "018-0006215219",
+      "020-0003695904",
+      "014-0005474887"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "LOAN-2",
+     "type": "LOAN",
+     "style": "topic",
+     "query": "저금리 대환대출",
+     "top3": [
+      "001-0015884458",
+      "469-0000913415",
+      "022-0004104244"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "LOAN-3",
+     "type": "LOAN",
+     "style": "situation",
+     "query": "싼 이자로 갈아타려면 기존 대출을 먼저 갚으라고 해요",
+     "top3": [
+      "055-0001331302",
+      "081-0003613786",
+      "014-0005474887"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "LOAN-4",
+     "type": "LOAN",
+     "style": "situation",
+     "query": "대출 승인 전에 신용점수를 올려야 한다며 돈을 보내래요",
+     "top3": [
+      "014-0005474989",
+      "055-0001331302"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "FAMILY-1",
+     "type": "FAMILY",
+     "style": "topic",
+     "query": "가족 사칭",
+     "top3": [
+      "214-0001477974",
+      "081-0003613786",
+      "001-0015884458"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "FAMILY-2",
+     "type": "FAMILY",
+     "style": "topic",
+     "query": "자녀 납치 빙자",
+     "top3": [
+      "003-0013741836",
+      "214-0001477974",
+      "029-0003009713"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "FAMILY-3",
+     "type": "FAMILY",
+     "style": "situation",
+     "query": "딸 목소리로 울면서 엄마 살려달라는 전화가 왔어요",
+     "top3": [
+      "001-0015884458",
+      "081-0003613786",
+      "214-0001477974"
+     ],
+     "hit3": true,
+     "rr10": 0.5,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "FAMILY-4",
+     "type": "FAMILY",
+     "style": "situation",
+     "query": "아들이라며 휴대폰이 고장 났다고 메신저로 돈을 부탁해요",
+     "top3": [
+      "214-0001477974",
+      "081-0003613786",
+      "277-0005718572"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "SMISH-1",
+     "type": "SMISH",
+     "style": "topic",
+     "query": "택배 문자 스미싱",
+     "top3": [
+      "003-0013758512",
+      "448-0000588999",
+      "277-0005715810"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "SMISH-2",
+     "type": "SMISH",
+     "style": "topic",
+     "query": "청첩장 부고 문자 링크",
+     "top3": [
+      "214-0001477974",
+      "014-0005472332",
+      "003-0013758512"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "SMISH-3",
+     "type": "SMISH",
+     "style": "situation",
+     "query": "배송 주소가 틀렸다는 문자 링크를 눌렀어요",
+     "top3": [
+      "421-0008760672",
+      "003-0013758512",
+      "214-0001477974"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "SMISH-4",
+     "type": "SMISH",
+     "style": "situation",
+     "query": "문자에 있는 링크로 앱을 깔았더니 휴대폰이 이상해요",
+     "top3": [
+      "214-0001477974",
+      "003-0013758512",
+      "092-0002408876"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "INVEST-1",
+     "type": "INVEST",
+     "style": "topic",
+     "query": "투자 리딩방 사기",
+     "top3": [
+      "014-0005474887",
+      "018-0006215219",
+      "448-0000589252"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "INVEST-2",
+     "type": "INVEST",
+     "style": "topic",
+     "query": "금 직거래 사기",
+     "top3": [
+      "448-0000589252",
+      "018-0006215219"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "INVEST-3",
+     "type": "INVEST",
+     "style": "situation",
+     "query": "유명 전문가가 광고에 나와서 수익을 보장한다며 투자하래요",
+     "top3": [
+      "014-0005474887",
+      "277-0005718572",
+      "056-0012121109"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "INVEST-4",
+     "type": "INVEST",
+     "style": "situation",
+     "query": "중고거래로 금을 팔았는데 내 계좌가 정지됐어요",
+     "top3": [
+      "018-0006215219",
+      "003-0013756131"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 1
+    }
+   ]
+  },
+  {
+   "system": "C:BAAI/bge-m3",
+   "overall": {
+    "n": 24,
+    "hit3": 0.5,
+    "mrr10": 0.4791666666666667,
+    "unique_stories3": 2.4166666666666665
+   },
+   "by_type": {
+    "INST": {
+     "n": 4,
+     "hit3": 1.0,
+     "mrr10": 0.875,
+     "unique_stories3": 2.75
+    },
+    "CARD": {
+     "n": 4,
+     "hit3": 0.0,
+     "mrr10": 0.0,
+     "unique_stories3": 2.5
+    },
+    "LOAN": {
+     "n": 4,
+     "hit3": 0.0,
+     "mrr10": 0.0,
+     "unique_stories3": 2.25
+    },
+    "FAMILY": {
+     "n": 4,
+     "hit3": 1.0,
+     "mrr10": 1.0,
+     "unique_stories3": 2.25
+    },
+    "SMISH": {
+     "n": 4,
+     "hit3": 0.0,
+     "mrr10": 0.0,
+     "unique_stories3": 3.0
+    },
+    "INVEST": {
+     "n": 4,
+     "hit3": 1.0,
+     "mrr10": 1.0,
+     "unique_stories3": 1.75
+    }
+   },
+   "by_style": {
+    "topic": {
+     "n": 12,
+     "hit3": 0.5,
+     "mrr10": 0.4583333333333333,
+     "unique_stories3": 2.4166666666666665
+    },
+    "situation": {
+     "n": 12,
+     "hit3": 0.5,
+     "mrr10": 0.5,
+     "unique_stories3": 2.4166666666666665
+    }
+   },
+   "unlabeled_in_top3": [],
+   "seconds_per_query": 0.06611480000007457,
+   "per_query": [
+    {
+     "qid": "INST-1",
+     "type": "INST",
+     "style": "topic",
+     "query": "검찰 사칭",
+     "top3": [
+      "586-0000121996",
+      "003-0013750983",
+      "032-0003426579"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "INST-2",
+     "type": "INST",
+     "style": "topic",
+     "query": "금융감독원 직원 사칭",
+     "top3": [
+      "003-0013741836",
+      "001-0015892415",
+      "022-0004104244"
+     ],
+     "hit3": true,
+     "rr10": 0.5,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "INST-3",
+     "type": "INST",
+     "style": "situation",
+     "query": "검사라면서 내 계좌가 범죄에 연루됐다고 전화가 왔어요",
+     "top3": [
+      "001-0015889519",
+      "001-0015884458",
+      "437-0000477534"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "INST-4",
+     "type": "INST",
+     "style": "situation",
+     "query": "수사 중이니 아무에게도 말하지 말고 모텔에 혼자 있으라고 했어요",
+     "top3": [
+      "001-0015884458",
+      "081-0003615521",
+      "277-0005718572"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "CARD-1",
+     "type": "CARD",
+     "style": "topic",
+     "query": "카드사 사칭",
+     "top3": [
+      "001-0015889519",
+      "586-0000121996",
+      "003-0013750983"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "CARD-2",
+     "type": "CARD",
+     "style": "topic",
+     "query": "해외 결제 승인 문자",
+     "top3": [
+      "014-0005474989",
+      "448-0000588999",
+      "001-0015892415"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "CARD-3",
+     "type": "CARD",
+     "style": "situation",
+     "query": "신청하지도 않은 카드가 발급됐다며 본인 확인을 하라는 전화",
+     "top3": [
+      "001-0015889519",
+      "014-0005474989",
+      "448-0000588999"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "CARD-4",
+     "type": "CARD",
+     "style": "situation",
+     "query": "카드 결제가 이상하다며 개인정보가 유출됐다고 앱 설치를 하래요",
+     "top3": [
+      "005-0001830721",
+      "014-0005474887",
+      "018-0006215219"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "LOAN-1",
+     "type": "LOAN",
+     "style": "topic",
+     "query": "대출 빙자 사기",
+     "top3": [
+      "003-0013741836",
+      "003-0013758512",
+      "022-0004104244"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "LOAN-2",
+     "type": "LOAN",
+     "style": "topic",
+     "query": "저금리 대환대출",
+     "top3": [
+      "018-0006215219",
+      "056-0012121109",
+      "055-0001329753"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "LOAN-3",
+     "type": "LOAN",
+     "style": "situation",
+     "query": "싼 이자로 갈아타려면 기존 대출을 먼저 갚으라고 해요",
+     "top3": [
+      "421-0008760672",
+      "014-0005474989",
+      "081-0003613786"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "LOAN-4",
+     "type": "LOAN",
+     "style": "situation",
+     "query": "대출 승인 전에 신용점수를 올려야 한다며 돈을 보내래요",
+     "top3": [
+      "654-0000165536",
+      "022-0004104244",
+      "005-0001830721"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "FAMILY-1",
+     "type": "FAMILY",
+     "style": "topic",
+     "query": "가족 사칭",
+     "top3": [
+      "003-0013741836",
+      "003-0013750983",
+      "001-0015880716"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "FAMILY-2",
+     "type": "FAMILY",
+     "style": "topic",
+     "query": "자녀 납치 빙자",
+     "top3": [
+      "003-0013741836",
+      "214-0001477974",
+      "448-0000588999"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "FAMILY-3",
+     "type": "FAMILY",
+     "style": "situation",
+     "query": "딸 목소리로 울면서 엄마 살려달라는 전화가 왔어요",
+     "top3": [
+      "214-0001477974",
+      "003-0013741836",
+      "001-0015884458"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "FAMILY-4",
+     "type": "FAMILY",
+     "style": "situation",
+     "query": "아들이라며 휴대폰이 고장 났다고 메신저로 돈을 부탁해요",
+     "top3": [
+      "214-0001477974",
+      "003-0013741836",
+      "018-0006215219"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "SMISH-1",
+     "type": "SMISH",
+     "style": "topic",
+     "query": "택배 문자 스미싱",
+     "top3": [
+      "005-0001830721",
+      "003-0013758512",
+      "421-0008749689"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "SMISH-2",
+     "type": "SMISH",
+     "style": "topic",
+     "query": "청첩장 부고 문자 링크",
+     "top3": [
+      "003-0013758512",
+      "421-0008749689",
+      "014-0005474887"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "SMISH-3",
+     "type": "SMISH",
+     "style": "situation",
+     "query": "배송 주소가 틀렸다는 문자 링크를 눌렀어요",
+     "top3": [
+      "003-0013758512",
+      "022-0004104244",
+      "001-0015884458"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "SMISH-4",
+     "type": "SMISH",
+     "style": "situation",
+     "query": "문자에 있는 링크로 앱을 깔았더니 휴대폰이 이상해요",
+     "top3": [
+      "003-0013758512",
+      "001-0015884458",
+      "079-0004113243"
+     ],
+     "hit3": false,
+     "rr10": 0.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "INVEST-1",
+     "type": "INVEST",
+     "style": "topic",
+     "query": "투자 리딩방 사기",
+     "top3": [
+      "014-0005474887",
+      "020-0003695904",
+      "008-0005315580"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 2
+    },
+    {
+     "qid": "INVEST-2",
+     "type": "INVEST",
+     "style": "topic",
+     "query": "금 직거래 사기",
+     "top3": [
+      "009-0005634253",
+      "020-0003695904"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 1
+    },
+    {
+     "qid": "INVEST-3",
+     "type": "INVEST",
+     "style": "situation",
+     "query": "유명 전문가가 광고에 나와서 수익을 보장한다며 투자하래요",
+     "top3": [
+      "014-0005474887",
+      "022-0004102748",
+      "052-0002311963"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 3
+    },
+    {
+     "qid": "INVEST-4",
+     "type": "INVEST",
+     "style": "situation",
+     "query": "중고거래로 금을 팔았는데 내 계좌가 정지됐어요",
+     "top3": [
+      "008-0005315580",
+      "469-0000913415"
+     ],
+     "hit3": true,
+     "rr10": 1.0,
+     "unique_stories3": 1
+    }
+   ]
+  }
+ ]
+}

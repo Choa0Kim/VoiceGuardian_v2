@@ -1,0 +1,24 @@
+{"qid": "INST-1", "type": "INST", "style": "topic", "query": "검찰 사칭"}
+{"qid": "INST-2", "type": "INST", "style": "topic", "query": "금융감독원 직원 사칭"}
+{"qid": "INST-3", "type": "INST", "style": "situation", "query": "검사라면서 내 계좌가 범죄에 연루됐다고 전화가 왔어요"}
+{"qid": "INST-4", "type": "INST", "style": "situation", "query": "수사 중이니 아무에게도 말하지 말고 모텔에 혼자 있으라고 했어요"}
+{"qid": "CARD-1", "type": "CARD", "style": "topic", "query": "카드사 사칭"}
+{"qid": "CARD-2", "type": "CARD", "style": "topic", "query": "해외 결제 승인 문자"}
+{"qid": "CARD-3", "type": "CARD", "style": "situation", "query": "신청하지도 않은 카드가 발급됐다며 본인 확인을 하라는 전화"}
+{"qid": "CARD-4", "type": "CARD", "style": "situation", "query": "카드 결제가 이상하다며 개인정보가 유출됐다고 앱 설치를 하래요"}
+{"qid": "LOAN-1", "type": "LOAN", "style": "topic", "query": "대출 빙자 사기"}
+{"qid": "LOAN-2", "type": "LOAN", "style": "topic", "query": "저금리 대환대출"}
+{"qid": "LOAN-3", "type": "LOAN", "style": "situation", "query": "싼 이자로 갈아타려면 기존 대출을 먼저 갚으라고 해요"}
+{"qid": "LOAN-4", "type": "LOAN", "style": "situation", "query": "대출 승인 전에 신용점수를 올려야 한다며 돈을 보내래요"}
+{"qid": "FAMILY-1", "type": "FAMILY", "style": "topic", "query": "가족 사칭"}
+{"qid": "FAMILY-2", "type": "FAMILY", "style": "topic", "query": "자녀 납치 빙자"}
+{"qid": "FAMILY-3", "type": "FAMILY", "style": "situation", "query": "딸 목소리로 울면서 엄마 살려달라는 전화가 왔어요"}
+{"qid": "FAMILY-4", "type": "FAMILY", "style": "situation", "query": "아들이라며 휴대폰이 고장 났다고 메신저로 돈을 부탁해요"}
+{"qid": "SMISH-1", "type": "SMISH", "style": "topic", "query": "택배 문자 스미싱"}
+{"qid": "SMISH-2", "type": "SMISH", "style": "topic", "query": "청첩장 부고 문자 링크"}
+{"qid": "SMISH-3", "type": "SMISH", "style": "situation", "query": "배송 주소가 틀렸다는 문자 링크를 눌렀어요"}
+{"qid": "SMISH-4", "type": "SMISH", "style": "situation", "query": "문자에 있는 링크로 앱을 깔았더니 휴대폰이 이상해요"}
+{"qid": "INVEST-1", "type": "INVEST", "style": "topic", "query": "투자 리딩방 사기"}
+{"qid": "INVEST-2", "type": "INVEST", "style": "topic", "query": "금 직거래 사기"}
+{"qid": "INVEST-3", "type": "INVEST", "style": "situation", "query": "유명 전문가가 광고에 나와서 수익을 보장한다며 투자하래요"}
+{"qid": "INVEST-4", "type": "INVEST", "style": "situation", "query": "중고거래로 금을 팔았는데 내 계좌가 정지됐어요"}

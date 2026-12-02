@@ -29,3 +29,6 @@ VoiceGuardian_리팩토링_인계문서.md
 # 새로 만드는 인덱스·모델 캐시 (팀 원본 Data/chroma_db 는 '전' 기준선으로 유지)
 Data/chroma_v2/
 eval/.cache/
+
+# 확인용 실행 결과
+eval/roleplay/results/smoke/
