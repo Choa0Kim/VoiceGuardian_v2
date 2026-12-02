@@ -44,6 +44,11 @@ class VoiceGuardianState(TypedDict):
     scenario_context: str
     scenario_type: Literal["phishing", "legitimate"]
     legitimate_result: str
+    # [개인 리팩토링 2026.12] RAG v2 롤플레이용
+    rag_cases: list[dict]          # 이번 시나리오에서 롤플레이가 참고하는 기사 문단
+    used_article_ids: list[str]    # 이미 쓴 기사 id (가디언 이후 새 시나리오에서 제외)
+    refresh_cases: bool            # True면 다음 롤플레이 턴에서 다시 검색
+    llm_meta: dict                 # 마지막 LLM 호출의 토큰 · 시간 정보 (성능 측정용)
 
 
 def validate_state(state: dict) -> VoiceGuardianState:
