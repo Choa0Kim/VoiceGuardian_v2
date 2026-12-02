@@ -1,8 +1,15 @@
 # LLM 설정 유틸리티
-# 에이전트별 ChatAnthropic 인스턴스 관리 (싱글톤 패턴)
+# 에이전트별 LLM 인스턴스 관리 (싱글톤 패턴)
+#
+# [개인 리팩토링 2026.12] LLM_PROVIDER로 공급자를 고른다.
+#   - anthropic (팀 원래 설정): ChatAnthropic, ANTHROPIC_API_KEY 필요
+#   - ollama: 로컬 Ollama(기본 qwen2.5:7b). API 키 없이 돌아가며, 대화 내용이 밖으로 나가지 않는다.
+# 에이전트 코드는 get_*_llm() 이름을 그대로 쓰므로 고칠 필요가 없다.
 
+import logging
 import os
-from langchain_anthropic import ChatAnthropic
+
+from langchain_core.language_models.chat_models import BaseChatModel
 
 from ..config import (
     MASTER_MODEL,
@@ -26,29 +33,47 @@ from ..config import (
     LANGCHAIN_ENDPOINT,
 )
 
+logger = logging.getLogger(__name__)
 
-# ============================================================================
-# 전역 LLM 인스턴스 (싱글톤)
-# - 인스턴스 생성은 Python 객체 생성일 뿐, API 호출 비용 없음
-# - 실제 비용은 invoke() 호출 시에만 발생
-# ============================================================================
+LLM_PROVIDER = os.getenv("LLM_PROVIDER", "ollama").lower()
+OLLAMA_MODEL = os.getenv("OLLAMA_MODEL", "qwen2.5:7b")
+OLLAMA_BASE_URL = os.getenv("OLLAMA_BASE_URL", "http://localhost:11434")
+LLM_TIMEOUT = float(os.getenv("LLM_TIMEOUT", "60"))
 
-_master_llm: ChatAnthropic | None = None
-_roleplay_llm: ChatAnthropic | None = None
-_evaluation_llm: ChatAnthropic | None = None
-_guardian_llm: ChatAnthropic | None = None
-_summary_llm: ChatAnthropic | None = None
+_instances: dict[str, BaseChatModel] = {}
 
 
 def _check_api_key() -> str:
-    """API 키 확인"""
+    """API 키 확인 (anthropic 공급자일 때만)"""
     api_key = os.environ.get("ANTHROPIC_API_KEY")
     if not api_key:
         raise ValueError(
             "ANTHROPIC_API_KEY 환경변수가 설정되지 않았습니다. "
-            ".env 파일에 설정하거나 환경변수로 지정해주세요."
+            ".env 파일에 설정하거나 LLM_PROVIDER=ollama 로 로컬 모델을 사용하세요."
         )
     return api_key
+
+
+def _make(model: str, temperature: float, max_tokens: int, **kwargs) -> BaseChatModel:
+    if LLM_PROVIDER == "anthropic":
+        from langchain_anthropic import ChatAnthropic
+
+        return ChatAnthropic(model=model, temperature=temperature, max_tokens=max_tokens,
+                             api_key=_check_api_key(), timeout=LLM_TIMEOUT, max_retries=2, **kwargs)
+    if LLM_PROVIDER == "ollama":
+        from langchain_ollama import ChatOllama
+
+        return ChatOllama(model=OLLAMA_MODEL, base_url=OLLAMA_BASE_URL, temperature=temperature,
+                          num_predict=max_tokens, client_kwargs={"timeout": LLM_TIMEOUT}, **kwargs)
+    raise ValueError(f"지원하지 않는 LLM_PROVIDER: {LLM_PROVIDER} (anthropic | ollama)")
+
+
+def _get(role: str, model: str, temperature: float, max_tokens: int) -> BaseChatModel:
+    if role not in _instances:
+        _instances[role] = _make(model, temperature, max_tokens)
+        logger.info("LLM 생성: role=%s provider=%s model=%s", role, LLM_PROVIDER,
+                    OLLAMA_MODEL if LLM_PROVIDER == "ollama" else model)
+    return _instances[role]
 
 
 def configure_langsmith_tracing() -> None:
@@ -65,89 +90,29 @@ def configure_langsmith_tracing() -> None:
     )
 
 
-def get_master_llm() -> ChatAnthropic:
-    """
-    Master Agent용 LLM
-    - 상황 분석 및 하위 에이전트 지시 생성
-    - temperature=0.3 (일관된 판단 + 약간의 유연성)
-    """
-    global _master_llm
-    if _master_llm is None:
-        _master_llm = ChatAnthropic(
-            model=MASTER_MODEL,
-            temperature=MASTER_TEMPERATURE,
-            max_tokens=MASTER_MAX_TOKENS,
-            api_key=_check_api_key(),
-        )
-    return _master_llm
+def get_master_llm() -> BaseChatModel:
+    """Master Agent용 LLM — 상황 분석 및 하위 에이전트 지시 생성 (temperature 0.3)"""
+    return _get("master", MASTER_MODEL, MASTER_TEMPERATURE, MASTER_MAX_TOKENS)
 
 
-def get_roleplay_llm() -> ChatAnthropic:
-    """
-    Roleplaying Agent용 LLM
-    - 보이스피싱범 역할 대사 생성
-    - temperature=0.8 (자연스럽고 다양한 대화)
-    """
-    global _roleplay_llm
-    if _roleplay_llm is None:
-        _roleplay_llm = ChatAnthropic(
-            model=ROLEPLAY_MODEL,
-            temperature=ROLEPLAY_TEMPERATURE,
-            max_tokens=ROLEPLAY_MAX_TOKENS,
-            api_key=_check_api_key(),
-        )
-    return _roleplay_llm
+def get_roleplay_llm() -> BaseChatModel:
+    """Roleplaying Agent용 LLM — 사기범/담당자 대사 생성 (temperature 0.8)"""
+    return _get("roleplay", ROLEPLAY_MODEL, ROLEPLAY_TEMPERATURE, ROLEPLAY_MAX_TOKENS)
 
 
-def get_evaluation_llm() -> ChatAnthropic:
-    """
-    Evaluator Agent용 LLM
-    - 사용자 응답 평가 (개인정보 노출 여부)
-    - temperature=0.0 (일관된 판단, deterministic)
-    """
-    global _evaluation_llm
-    if _evaluation_llm is None:
-        _evaluation_llm = ChatAnthropic(
-            model=EVALUATION_MODEL,
-            temperature=EVALUATION_TEMPERATURE,
-            max_tokens=EVALUATION_MAX_TOKENS,
-            api_key=_check_api_key(),
-        )
-    return _evaluation_llm
+def get_evaluation_llm() -> BaseChatModel:
+    """Evaluator Agent용 LLM — 사용자 응답 평가 (temperature 0.0)"""
+    return _get("evaluation", EVALUATION_MODEL, EVALUATION_TEMPERATURE, EVALUATION_MAX_TOKENS)
 
 
-def get_guardian_llm() -> ChatAnthropic:
-    """
-    Guardian Agent용 LLM
-    - 위험 상황 교육 메시지 생성
-    - temperature=0.5 (신뢰성 있는 교육 + 자연스러운 표현)
-    """
-    global _guardian_llm
-    if _guardian_llm is None:
-        _guardian_llm = ChatAnthropic(
-            model=GUARDIAN_MODEL,
-            temperature=GUARDIAN_TEMPERATURE,
-            max_tokens=GUARDIAN_MAX_TOKENS,
-            api_key=_check_api_key(),
-        )
-    return _guardian_llm
+def get_guardian_llm() -> BaseChatModel:
+    """Guardian Agent용 LLM — 교육 메시지 생성 (temperature 0.5)"""
+    return _get("guardian", GUARDIAN_MODEL, GUARDIAN_TEMPERATURE, GUARDIAN_MAX_TOKENS)
 
 
-def get_summary_llm() -> ChatAnthropic:
-    """
-    메모리 요약용 LLM
-    - 대화 내용 요약
-    - temperature=0.0 (일관된 요약)
-    """
-    global _summary_llm
-    if _summary_llm is None:
-        _summary_llm = ChatAnthropic(
-            model=SUMMARY_MODEL,
-            temperature=SUMMARY_TEMPERATURE,
-            max_tokens=SUMMARY_MAX_TOKENS,
-            api_key=_check_api_key(),
-        )
-    return _summary_llm
+def get_summary_llm() -> BaseChatModel:
+    """메모리 요약용 LLM (temperature 0.0)"""
+    return _get("summary", SUMMARY_MODEL, SUMMARY_TEMPERATURE, SUMMARY_MAX_TOKENS)
 
 
 # ============================================================================
@@ -159,25 +124,16 @@ def get_llm(
     temperature: float = 0.7,
     max_tokens: int = 1024,
     **kwargs
-) -> ChatAnthropic:
-    """
-    범용 LLM 인스턴스 생성 (싱글톤 아님, 매번 새로 생성)
-    특별한 설정이 필요할 때 사용
-    """
-    return ChatAnthropic(
-        model=model,
-        temperature=temperature,
-        max_tokens=max_tokens,
-        api_key=_check_api_key(),
-        **kwargs
-    )
+) -> BaseChatModel:
+    """범용 LLM 인스턴스 생성 (싱글톤 아님, 매번 새로 생성)"""
+    return _make(model, temperature, max_tokens, **kwargs)
 
 
-def get_llm_for_evaluation(**kwargs) -> ChatAnthropic:
+def get_llm_for_evaluation(**kwargs) -> BaseChatModel:
     """하위 호환: get_evaluation_llm() 사용 권장"""
     return get_evaluation_llm()
 
 
-def get_llm_for_roleplay(**kwargs) -> ChatAnthropic:
+def get_llm_for_roleplay(**kwargs) -> BaseChatModel:
     """하위 호환: get_roleplay_llm() 사용 권장"""
     return get_roleplay_llm()
