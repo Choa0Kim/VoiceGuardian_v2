@@ -1,0 +1,26 @@
+{
+ "1": {
+  "system": "before",
+  "session_id": "INVEST-coop"
+ },
+ "2": {
+  "system": "before",
+  "session_id": "LOAN-coop"
+ },
+ "3": {
+  "system": "after",
+  "session_id": "INST-coop"
+ },
+ "4": {
+  "system": "after",
+  "session_id": "SMISH-coop"
+ },
+ "5": {
+  "system": "before",
+  "session_id": "INST-skep"
+ },
+ "6": {
+  "system": "before",
+  "session_id": "CARD-coop"
+ }
+}
