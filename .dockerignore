@@ -1,0 +1,12 @@
+.git
+.venv*
+**/__pycache__
+.env
+VoiceGuardian_리팩토링_인계문서.md
+Data/chroma_db
+Data/chroma_v2
+Data/sessions.sqlite
+eval/.cache
+eval/roleplay/results
+research
+Image
