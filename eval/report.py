@@ -79,6 +79,37 @@ def roleplay_table(rows_def, title: str) -> list[str]:
     return out
 
 
+def pii_section() -> list[str]:
+    held = ROOT / "eval" / "pii" / "results" / "heldout_gpt794.json"
+    cmp_ = ROOT / "eval" / "pii" / "results" / "v9_vs_v10.json"
+    if not (held.exists() and cmp_.exists()):
+        return []
+    h = json.load(open(held, encoding="utf-8"))
+    c = json.load(open(cmp_, encoding="utf-8"))
+    out = ["## 4. 개인정보 탐지 모델 (공모전 때 본인 학습 → 재측정 → v10)", "",
+           "- 공모전 노트북의 v9_hardcore 기록: 생성기 시험 1,000문장 정확도 0.971. 시험 문장의 약 절반이 학습 세트와 같은 문장이라 학습 분포 안의 값이다.",
+           f"- 재측정: v9 학습에 쓰지 않은 GPT 대화 {h['n']}문장(개인정보 {h['n_pii']}), 기준값 0.85", "",
+           "| 입력 | 정확도 | 정밀도 | 재현율 | F1 | CPU ms/건 |", "|---|---|---|---|---|---|"]
+    names = {"full": "대화 전체", "user": "사용자 발화만 (서비스 입력)"}
+    for view, v in h["views"].items():
+        m = v["at_0_85"]
+        out.append(f"| v9 · {names[view]} | {m['accuracy']:.3f} | {m['precision']:.3f} | {m['recall']:.3f} | {m['f1']:.3f} | {v['latency_ms']['p50']:.0f} |")
+    out += ["", f"**v9 → v10** (GPT 대화를 고정 시드로 학습 472 / 검증 84 / 시험 {c['test_n']}으로 나눔. 시험 세트는 학습 · 기준값 선택에 쓰지 않음)", "",
+            "| 구성 | 기준값 | 정확도 | 정밀도 | 재현율 | F1 | 놓침 | 잘못 울림 |", "|---|---|---|---|---|---|---|---|"]
+    for r in c["rows"]:
+        for key in ("at_0.85", "at_dev_best"):
+            m = r[key]
+            tag = "0.85" if key == "at_0.85" else f"{m['threshold']:.2f} (검증 최적)"
+            out.append(f"| {r['config']} | {tag} | {m['accuracy']:.3f} | {m['precision']:.3f} | {m['recall']:.3f} | {m['f1']:.3f} | {m['fn']} | {m['fp']} |")
+    reg = c.get("regression", {})
+    if reg:
+        out += ["", "노트북에서 직접 설계한 함정 문장 15개(의도한 정답): " +
+                " · ".join(f"{'v10' if p.endswith('v10') else 'v9'} {g['match']}/{g['n']}" for p, g in reg.items())]
+    out += ["", "v10: v9에서 이어 학습(GPT 학습 분할 2배 + 노트북 생성기 문장 1,000, 3 epoch, 55초 · RTX 4050). 입력은 (직전 사기범 발화, 사용자 발화) 쌍.",
+            "GPT 라벨은 대화 단위이고 잡음이 있다(예: 아직 말하지 않은 '끝자리만 말하면 되죠?'가 1). 묻지 않았는데 스스로 말한 동네 수준 주소는 놓친다.", ""]
+    return out
+
+
 def main() -> None:
     first = load_scores("exaone", "before")
     n = len(first) if first else 0
@@ -103,6 +134,7 @@ def main() -> None:
               "| MCP 도구 호출 | 통과 (`eval/api/mcp_check.py`: stdio 클라이언트에서 search_phishing_cases 호출) |",
               "| Docker | 통과 (`docker compose up` → `eval/api/http_check.py` step1 → `docker compose restart api` → step2: 재시작 후 같은 세션 조회 · 다음 턴 진행) |", "",
               "턴 지연은 노트북 GPU(RTX 4050 6GB)에서 Ollama가 모델 일부를 CPU로 내리는 상황에 따라 달라져, 통제된 벤치마크가 아니다.", ""]
+    lines += pii_section()
     (ROOT / "docs").mkdir(exist_ok=True)
     (ROOT / "docs" / "RESULTS.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))

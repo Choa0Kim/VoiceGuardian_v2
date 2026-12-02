@@ -123,7 +123,7 @@ def md_table_html(md: str) -> str:
 def results_page(section: str) -> Path:
     md = (ROOT / "docs" / "RESULTS.md").read_text(encoding="utf-8")
     parts = md.split("\n## ")
-    pick = {"rag": "1.", "roleplay": "2."}[section]
+    pick = {"rag": "1.", "roleplay": "2.", "pii": "4."}[section]
     body = next("## " + p for p in parts if p.startswith(pick))
     css = BASE_CSS + "table{border-collapse:collapse;width:100%;font-size:13px;margin:10px 0} th,td{border:1px solid #e5e7eb;padding:6px 8px;text-align:center} th{background:#f3f4f6} td:first-child{text-align:left} .li{font-size:13px;margin:3px 0;color:#4b5563} p{font-size:14px}"
     page = f'<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body><div class="card" style="max-width:1500px">{md_table_html(body)}</div></body></html>'
@@ -174,6 +174,7 @@ def main() -> None:
         "architecture": lambda: shot(architecture_page().as_uri(), "architecture.png", 1600, 820, 10000),
         "results_rag": lambda: shot(results_page("rag").as_uri(), "results_rag.png", 1600, 720),
         "results_roleplay": lambda: shot(results_page("roleplay").as_uri(), "results_roleplay.png", 1600, 900),
+        "results_pii": lambda: shot(results_page("pii").as_uri(), "results_pii.png", 1500, 1000),
         "api_docs": lambda: shot(f"{a.api}/docs", "api_docs.png", 1400, 1100, 10000, do_trim=False),
         # GitHub 화면은 README 영역만 남긴다 (오른쪽 Contributors는 GitHub 캐시가 늦게 갱신돼 제외)
         "github_readme": lambda: (shot(REPO, "github_readme.png", 1400, 2300, 10000, do_trim=False), crop("github_readme.png", (90, 1075, 1000, 2300))),

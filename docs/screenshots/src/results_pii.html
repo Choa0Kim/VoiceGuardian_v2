@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+body{font-family:'Malgun Gothic','Apple SD Gothic Neo',sans-serif;background:#f5f6f8;margin:0;padding:32px;color:#1f2328}
+.card{background:#fff;border-radius:14px;box-shadow:0 2px 10px rgba(0,0,0,.08);padding:28px 32px;max-width:1100px;margin:0 auto 20px}
+h1{font-size:24px;margin:0 0 6px} .sub{color:#6b7280;font-size:14px;margin-bottom:18px}
+h2{font-size:17px;margin:22px 0 10px;color:#374151}
+.tag{display:inline-block;background:#eef2ff;color:#3730a3;border-radius:999px;padding:3px 12px;font-size:13px;margin-right:6px}
+.guardian{background:#f0fdf4;border-left:4px solid #16a34a;padding:16px 20px;border-radius:8px;line-height:1.7;font-size:15px;white-space:pre-wrap}
+.src{padding:10px 0;border-bottom:1px solid #eee;font-size:14px} .src a{color:#2563eb;text-decoration:none}
+.turn{font-size:14px;line-height:1.6;margin:6px 0} .u{color:#374151} .a{color:#b91c1c}
+.foot{color:#9ca3af;font-size:12px;text-align:center;margin-top:10px}
+table{border-collapse:collapse;width:100%;font-size:13px;margin:10px 0} th,td{border:1px solid #e5e7eb;padding:6px 8px;text-align:center} th{background:#f3f4f6} td:first-child{text-align:left} .li{font-size:13px;margin:3px 0;color:#4b5563} p{font-size:14px}</style></head><body><div class="card" style="max-width:1500px"><h2>4. 개인정보 탐지 모델 (공모전 때 본인 학습 → 재측정 → v10)</h2>
+<div class="li">• 공모전 노트북의 v9_hardcore 기록: 생성기 시험 1,000문장 정확도 0.971. 시험 문장의 약 절반이 학습 세트와 같은 문장이라 학습 분포 안의 값이다.</div>
+<div class="li">• 재측정: v9 학습에 쓰지 않은 GPT 대화 794문장(개인정보 415), 기준값 0.85</div>
+<table><tr><th>입력</th><th>정확도</th><th>정밀도</th><th>재현율</th><th>F1</th><th>CPU ms/건</th></tr><tr><td>v9 · 대화 전체</td><td>0.646</td><td>0.972</td><td>0.333</td><td>0.496</td><td>23</td></tr><tr><td>v9 · 사용자 발화만 (서비스 입력)</td><td>0.722</td><td>0.958</td><td>0.489</td><td>0.648</td><td>19</td></tr></table>
+<p><b>v9 → v10</b> (GPT 대화를 고정 시드로 학습 472 / 검증 84 / 시험 238으로 나눔. 시험 세트는 학습 · 기준값 선택에 쓰지 않음)</p>
+<table><tr><th>구성</th><th>기준값</th><th>정확도</th><th>정밀도</th><th>재현율</th><th>F1</th><th>놓침</th><th>잘못 울림</th></tr><tr><td>v9 · 사용자 발화만 (현재 서비스)</td><td>0.85</td><td>0.735</td><td>0.969</td><td>0.508</td><td>0.667</td><td>61</td><td>2</td></tr><tr><td>v9 · 사용자 발화만 (현재 서비스)</td><td>0.75 (검증 최적)</td><td>0.748</td><td>0.971</td><td>0.532</td><td>0.688</td><td>58</td><td>2</td></tr><tr><td>v9 · 문장 쌍</td><td>0.85</td><td>0.706</td><td>0.966</td><td>0.452</td><td>0.615</td><td>68</td><td>2</td></tr><tr><td>v9 · 문장 쌍</td><td>0.20 (검증 최적)</td><td>0.777</td><td>0.899</td><td>0.645</td><td>0.751</td><td>44</td><td>9</td></tr><tr><td>v10 · 문장 쌍</td><td>0.85</td><td>0.882</td><td>0.936</td><td>0.831</td><td>0.880</td><td>21</td><td>7</td></tr><tr><td>v10 · 문장 쌍</td><td>0.70 (검증 최적)</td><td>0.882</td><td>0.929</td><td>0.839</td><td>0.881</td><td>20</td><td>8</td></tr></table>
+<p>노트북에서 직접 설계한 함정 문장 15개(의도한 정답): v9 13/15 · v10 14/15</p>
+<p>v10: v9에서 이어 학습(GPT 학습 분할 2배 + 노트북 생성기 문장 1,000, 3 epoch, 55초 · RTX 4050). 입력은 (직전 사기범 발화, 사용자 발화) 쌍.</p>
+<p>GPT 라벨은 대화 단위이고 잡음이 있다(예: 아직 말하지 않은 &#x27;끝자리만 말하면 되죠?&#x27;가 1). 묻지 않았는데 스스로 말한 동네 수준 주소는 놓친다.</p></div></body></html>
