@@ -39,7 +39,8 @@ def rag_section() -> list[str]:
         cells = " | ".join(f"{r['by_type'][t]['hit3']:.2f}" for t in TYPES)
         out.append(f"| {LABEL[stage]} | {model.split('/')[-1] or 'all-MiniLM-L6-v2 (Chroma 기본)'} | {o['hit3']:.2f} | "
                    f"{o['mrr10']:.2f} | {o['unique_stories3']:.2f} | {cells} |")
-    out += ["", "유형별 칸은 그 유형 질문 4개의 hit@3이다. 카드 · 대출 · 택배 유형은 C까지 정답 기사가 말뭉치에 없었다."]
+    out += ["", "유형별 칸은 그 유형 질문 4개의 hit@3이다. 카드 · 대출 · 택배 유형은 C까지 정답 기사가 말뭉치에 없었다.",
+            "D의 hit@3 0.96은 새 기사 106건의 LLM 판정 초안 기준이다(기존 86건은 표본 19건을 검수했고 모두 일치). 확신이 낮은 새 기사 판정 35건을 모두 오답으로 가정해도 0.88(21/24)이다."]
     return out
 
 
