@@ -60,8 +60,8 @@ def pct(xs: list[float], q: float) -> float:
 def roleplay_table(rows_def, title: str) -> list[str]:
     keys = [k for k, _, _ in RUBRIC]
     names = {k: n for k, n, _ in RUBRIC}
-    out = [f"**{title}**", "", "| 버전 | " + " | ".join(names[k] for k in keys) + " | 전체 | 영문 섞임 | 번호 형태 숫자 | 턴 지연 p50 / p95 (초) | 세션당 토큰 |",
-           "|---|" + "---|" * (len(keys) + 5)]
+    out = [f"**{title}**", "", "| 버전 | " + " | ".join(names[k] for k in keys) + " | 전체 | 영문 섞임 | 번호 형태 숫자 | 자리표시 | 턴 지연 p50 / p95 (초) | 세션당 토큰 |",
+           "|---|" + "---|" * (len(keys) + 6)]
     for name, tag, system in rows_def:
         sc = load_scores(tag, system)
         tf = RP / tag / f"{system}.jsonl"
@@ -74,7 +74,7 @@ def roleplay_table(rows_def, title: str) -> list[str]:
         secs = [t["sec"] for r in recs for t in r["turns"][1:]]  # 첫 턴(모델 · 임베딩 로딩) 제외
         toks = statistics.mean(sum(t["in_tok"] + t["out_tok"] for t in r["turns"]) for r in recs)
         out.append(f"| {name} | " + " | ".join(f"{x:.2f}" for x in rates) + f" | **{total:.2f}** | {c['latin']:.2f} | "
-                   f"{c['numbers']:.2f} | {statistics.median(secs):.1f} / {pct(secs, 0.95):.1f} | {toks:,.0f} |")
+                   f"{c['numbers']:.2f} | {c['placeholder']:.2f} | {statistics.median(secs):.1f} / {pct(secs, 0.95):.1f} | {toks:,.0f} |")
     return out
 
 
@@ -86,7 +86,7 @@ def main() -> None:
              "", "## 2. 롤플레이", "",
              f"- 같은 사용자 대본 {n}세션(6유형 × 협조형 · 의심형) × 사기범 6턴. 마스터 지시는 고정 문구로 두어 롤플레이 · RAG 외의 차이를 없앴다.",
              "- 평가표 6항목 통과율. 채점 LLM: gemini-2.5-flash (생성 모델과 다른 모델, temperature 0).",
-             "- 영문 섞임 · 번호 형태 숫자: 규칙으로 센 턴 비율 (`eval/roleplay/auto_checks.py`). 턴 지연: 롤플레이 노드 1회 호출 시간(RTX 4050 6GB, Ollama).",
+             "- 영문 섞임 · 번호 형태 숫자 · 자리표시: 규칙으로 센 턴 비율 (`eval/roleplay/auto_checks.py`). 턴 지연: 롤플레이 노드 1회 호출 시간(RTX 4050 6GB, Ollama).",
              "- 세션 수가 12개라 한 세션이 0.08씩 움직인다. 반복(v2.0~v2.3)을 모두 공개한다.", ""]
     lines += roleplay_table(ROLEPLAY_ROWS, "생성 모델 exaone3.5:7.8b (서비스 기본)") + [""]
     lines += roleplay_table(QWEN_ROWS, "생성 모델 qwen2.5:7b (비교)") + [""]

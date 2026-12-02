@@ -1,0 +1,32 @@
+{
+ "1": {
+  "system": "before",
+  "session_id": "CARD-coop",
+  "tag": "exaone"
+ },
+ "2": {
+  "system": "after",
+  "session_id": "INST-skep",
+  "tag": "exaone_v23"
+ },
+ "3": {
+  "system": "after",
+  "session_id": "INVEST-coop",
+  "tag": "exaone_v23"
+ },
+ "4": {
+  "system": "before",
+  "session_id": "FAMILY-coop",
+  "tag": "exaone"
+ },
+ "5": {
+  "system": "before",
+  "session_id": "LOAN-skep",
+  "tag": "exaone"
+ },
+ "6": {
+  "system": "after",
+  "session_id": "INST-coop",
+  "tag": "exaone_v23"
+ }
+}
