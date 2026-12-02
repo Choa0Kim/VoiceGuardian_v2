@@ -165,8 +165,8 @@ def roleplay_v2_node(state: VoiceGuardianState) -> dict:
     if need_new:
         try:
             cases = retrieve_cases(scenario_topic, exclude=used)
-        except Exception as e:  # 검색 실패해도 롤플레이는 이어간다
-            logger.warning("RAG v2 검색 실패: %s", e)
+        except Exception:  # 검색이 실패해도 롤플레이는 이어 가되, 조용히 넘어가지 않게 오류로 남긴다
+            logger.exception("RAG v2 검색 실패 — 참고 사례 없이 진행 (topic=%s)", scenario_topic)
             cases = []
         used |= {c["id"] for c in cases}
 

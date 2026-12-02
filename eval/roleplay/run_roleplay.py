@@ -107,6 +107,9 @@ def main() -> None:
             for s in sessions:
                 rec = run_session(system, s, node, recorder)
                 rec["model"] = os.getenv("OLLAMA_MODEL", "exaone3.5:7.8b")
+                if system == "after" and not rec["articles"]:
+                    rec["rag_error"] = True
+                    print(f"!!! [{system}] {s['id']}: 검색 결과 0건 — RAG가 동작하지 않았습니다. 결과를 비교에 쓰지 마세요.")
                 f.write(json.dumps(rec, ensure_ascii=False) + "\n")
                 f.flush()
                 print(f"[{system}] {s['id']} 완료 · 턴 평균 {sum(t['sec'] for t in rec['turns']) / len(rec['turns']):.1f}초")

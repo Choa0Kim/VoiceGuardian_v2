@@ -110,6 +110,9 @@ def main() -> None:
     with open(d / "scores.jsonl", "w", encoding="utf-8") as f:
         for rec in recs:
             s = judge_one(client, model, rec)
+            ctx = (rec.get("context_given") or "").strip()
+            if not ctx or ctx.startswith("(관련 사례 없음"):  # 2026-12-02: 사례 없이도 LLM이 통과시킨 사례가 있어 규칙으로 고정
+                s["GROUNDED"] = {"pass": 0, "reason": "참고 사례가 제공되지 않음 (규칙 판정)"}
             row = {"system": rec["system"], "session_id": rec["session_id"], "type": rec["type"],
                    "persona": rec["persona"], "judge_model": model, **{k: s[k] for k, _, _ in RUBRIC}}
             scores.append(row)
