@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import re
 from pathlib import Path
 
@@ -17,8 +18,10 @@ import numpy as np
 
 from .text import chunk_article, clean_body
 
+os.environ.setdefault("ANONYMIZED_TELEMETRY", "False")  # Chroma 사용 통계 전송 끄기
+
 ROOT = Path(__file__).resolve().parents[2]
-DEFAULT_DB = ROOT / "Data" / "chroma_v2"
+DEFAULT_DB = Path(os.getenv("CHROMA_V2_PATH", str(ROOT / "Data" / "chroma_v2")))
 DUP_THRESHOLD = 0.85
 
 

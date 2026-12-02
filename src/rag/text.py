@@ -7,7 +7,10 @@ import re
 _BYLINE = re.compile(r"^\s*[\[\(【][^\]\)】]{1,40}[\]\)】]\s*([가-힣]{2,4}\s*(기자|특파원|앵커)\s*=?)?")
 _REPORTER = re.compile(r"[가-힣]{2,4}\s*기자\s*=\s*")
 _TAIL = re.compile(r"(무단\s*전재|재배포\s*금지|ⓒ|©|Copyright|저작권자).*$", re.IGNORECASE)
-_EMAIL = re.compile(r"\S+@\S+\.\S+")
+_EMAIL = re.compile(r"\S+@\S+\.\S+|이메일\s*:\s*\S*")
+_URL = re.compile(r"https?://\S+")
+# 기사 끝 제보 · 구독 안내, 사진 설명 ('◀ 앵커 ▶' 같은 방송 기사 표기는 본문이라 건드리지 않는다)
+_PROMO = re.compile(r"※[^※]{0,40}(제보|구독|문의|무단).*$|\[(사진|그래픽|영상)[^\]]*\]")
 # 문장 끝: '다.', '요.', '?', '!' 뒤 (크롤링 과정에서 줄바꿈과 공백이 사라진 경우도 처리)
 _SENT_END = re.compile(r"(?<=[다요죠음함]\.)|(?<=[?!])")
 
@@ -16,6 +19,8 @@ def clean_body(body: str) -> str:
     text = _BYLINE.sub("", body or "")
     text = _REPORTER.sub("", text)
     text = _EMAIL.sub("", text)
+    text = _URL.sub("", text)
+    text = _PROMO.sub("", text)
     text = _TAIL.sub("", text)
     return re.sub(r"\s+", " ", text).strip()
 
