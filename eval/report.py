@@ -92,11 +92,12 @@ def main() -> None:
     lines += roleplay_table(ROLEPLAY_ROWS, "생성 모델 exaone3.5:7.8b (서비스 기본)") + [""]
     lines += roleplay_table(QWEN_ROWS, "생성 모델 qwen2.5:7b (비교)") + [""]
     lines += ["## 3. 서비스", "", "| 항목 | 결과 |", "|---|---|"]
-    for tag in ("v1", "v2"):
+    for tag in ("v1", "v2", "v2_pii_model"):
         f = ROOT / "eval" / "api" / "results" / f"latency_{tag}.json"
         if f.exists():
             d = json.load(open(f, encoding="utf-8"))
-            lines.append(f"| API 한 턴 전체 지연 · 롤플레이 {d['roleplay_version']} ({d['llm']}) | p50 {d['p50']:.1f}초 · p95 {d['p95']:.1f}초 "
+            how = "평가: 개인정보 모델(KcELECTRA, CPU)" if tag == "v2_pii_model" else "평가: LLM"
+            lines.append(f"| API 한 턴 전체 지연 · 롤플레이 {d['roleplay_version']} · {how} ({d['llm']}) | p50 {d['p50']:.1f}초 · p95 {d['p95']:.1f}초 "
                          f"(턴 {d['n_turns']}개, 가디언 개입으로 끝난 세션 {d['sessions_ended_early']}개) |")
     lines += ["| 서버 재시작 후 세션 유지 | 통과 (`eval/api/persistence_check.py`: 프로세스를 새로 띄운 뒤 같은 세션 조회 · 다음 턴 진행) |",
               "| MCP 도구 호출 | 통과 (`eval/api/mcp_check.py`: stdio 클라이언트에서 search_phishing_cases 호출) |",

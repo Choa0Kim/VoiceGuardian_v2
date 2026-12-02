@@ -16,6 +16,7 @@
 | 롤플레이 | 시나리오 시작 때 한 번 검색, 기사 앞 500자 전달. 가디언 뒤에도 같은 기사 | 질문과 가까운 문단 전달, 가디언 뒤 다른 기사로 재검색, 단계 안내, 출력 가드 |
 | 가디언 리포트 | 가디언이 따로 검색한 기사 인용 | 롤플레이가 실제로 쓴 기사를 인용 |
 | LLM | Claude API 전용 | 공급자 선택(로컬 Ollama 기본, API 키 없이 실행) |
+| 개인정보 탐지 | 학습 모델 가중치가 저장소에 없어 LLM 판정으로 대체 | 공모전 때 학습한 KcELECTRA 모델을 연결(노트북 기록과 15문장 대조 15/15). 평가가 LLM 호출 대신 CPU 분류로 바뀜 |
 | 서비스 | Streamlit이 그래프를 직접 호출, 대화는 메모리에만 | FastAPI + SQLite 세션 저장(재시작해도 이어짐), Docker, MCP 서버. Streamlit 화면은 아직 팀 버전 그대로(그래프 직접 호출) |
 | 평가 | 없음 | 검색 · 롤플레이 평가 세트와 재현 스크립트 |
 
@@ -99,6 +100,7 @@ flowchart LR
 - MCP 클라이언트(stdio)에서 `search_phishing_cases` 호출 확인 (`eval/api/mcp_check.py`).
 - `docker compose up`으로 API 컨테이너 실행(LLM은 호스트 Ollama), `docker compose restart api` 뒤에도 같은 세션이 이어짐 확인 (`eval/api/http_check.py`).
 - API 한 턴 전체(마스터 → 평가 → 롤플레이/가디언) 지연, exaone3.5:7.8b · RTX 4050 6GB: 팀 롤플레이 p50 14.6초 · p95 17.6초(12턴), v2 p50 16.9초 · p95 32.1초(10턴). v2의 p95는 v2에서만 발생한 가디언 개입 턴(긴 교육 메시지 생성)의 영향이 크고, 턴 수가 적어 단정하지 않는다 (`eval/api/latency.py`).
+- 개인정보 탐지 모델(KcELECTRA, CPU)을 연결한 뒤 같은 조건의 API 턴 지연 p50이 **16.9초 → 6.2초**(같은 대본 3세션, 측정 턴 10개 / 12개)로 줄었다. 평가 에이전트의 LLM 호출이 로컬 분류로 바뀌었기 때문이다. p95(32.1초 → 7.4초)는 앞 측정에만 가디언 개입 턴이 있어 조건이 달라 성과로 쓰지 않는다.
 - 출처가 달린 훈련 리포트 예시: [docs/sample_report.json](docs/sample_report.json)
 
 ## 화면
@@ -123,10 +125,13 @@ pip install -r requirements-v2.txt
 # 2) 로컬 LLM
 ollama pull exaone3.5:7.8b
 
-# 3) 검색 인덱스 (eval/rag/data/corpus_full.jsonl → Data/chroma_v2)
+# 3) 개인정보 탐지 모델 (선택, 공모전 때 학습한 가중치 model.safetensors 필요 → models/pii_detector)
+python -m tools.prepare_pii_model --src <가중치 zip 또는 model.safetensors>
+
+# 4) 검색 인덱스 (eval/rag/data/corpus_full.jsonl → Data/chroma_v2)
 python -m src.rag.ensure_index
 
-# 4) API 서버 → http://localhost:8000/docs
+# 5) API 서버 → http://localhost:8000/docs
 OLLAMA_MODEL=exaone3.5:7.8b uvicorn src.api.main:api --port 8000
 
 # Docker (LLM은 호스트 Ollama 사용)
@@ -159,7 +164,7 @@ python -m eval.report --rag final --roleplay qwen exaone                        
 - **기사 데이터.** 네이버 뉴스 본문을 그대로 저장한다(팀 방식 유지). 공개 배포용으로는 요약 · 링크만 남기는 편이 맞다.
 - **평가 에이전트(거절 · 개인정보 판정)는 측정하지 않았다.** 팀 코드 그대로이고, 개인정보 모델 가중치가 없어 LLM이 대신 판정한다. Docker 확인 중 "정보가 유출된 건가요? 어떻게 해야 하죠?"처럼 걱정하며 묻는 말을 거절로 오판해 가디언이 세션을 끝낸 사례가 있었다. 예시 리포트는 명확히 두 번 거절한 세션으로 다시 만들었다. 세션을 끝낸 마지막 사용자 발화가 대화 기록에 남지 않는 점도 팀 흐름 그대로다.
 - **확인하지 않은 흐름:** Streamlit 화면(아직 API가 아니라 그래프를 직접 호출), STT · TTS 음성, 정상 통화 시나리오(버그 수정 뒤 재확인 안 함), 주제 없이 시작해 마스터가 주제를 묻는 흐름, CLI 데모.
-- **개인정보 탐지 모델은 이번 범위 밖이다.** 가중치가 저장소에 없어 LLM 판정으로 대체되며, 평가 에이전트의 구조화 출력이 로컬 7B 모델에서 형식 오류로 실패하는 경우가 있었다.
+- **개인정보 탐지 모델의 성능은 다시 재지 않았다.** 공모전 때 학습한 모델(v9_hardcore)을 연결만 했고, 정밀도 · 재현율과 기준값 0.85는 그대로다. 가중치는 저장소에 없고 `tools/prepare_pii_model.py`로 만든다. 이 경로에서는 거절 판정이 LLM 대신 팀의 정규식으로 바뀌는데, "누구세요?" 같은 질문도 거절로 잡는 한계가 있다. 모델이 없으면 LLM 판정으로 자동 대체되며, 로컬 7B 모델에서는 구조화 출력이 형식 오류로 실패한 경우가 있었다.
 
 ## 팀 · 크레딧
 

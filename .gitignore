@@ -32,3 +32,7 @@ eval/.cache/
 
 # 확인용 실행 결과
 eval/roleplay/results/smoke/
+
+# 모델 가중치 압축 파일 (저장소에 올리지 않음)
+*.zip
+models/

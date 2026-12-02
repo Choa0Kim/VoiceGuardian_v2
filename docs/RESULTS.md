@@ -48,8 +48,9 @@ D의 hit@3 0.96은 새 기사 106건의 LLM 판정 초안 기준이다(기존 86
 
 | 항목 | 결과 |
 |---|---|
-| API 한 턴 전체 지연 · 롤플레이 v1 (exaone3.5:7.8b) | p50 14.6초 · p95 17.6초 (턴 12개, 가디언 개입으로 끝난 세션 0개) |
-| API 한 턴 전체 지연 · 롤플레이 v2 (exaone3.5:7.8b) | p50 16.9초 · p95 32.1초 (턴 10개, 가디언 개입으로 끝난 세션 1개) |
+| API 한 턴 전체 지연 · 롤플레이 v1 · 평가: LLM (exaone3.5:7.8b) | p50 14.6초 · p95 17.6초 (턴 12개, 가디언 개입으로 끝난 세션 0개) |
+| API 한 턴 전체 지연 · 롤플레이 v2 · 평가: LLM (exaone3.5:7.8b) | p50 16.9초 · p95 32.1초 (턴 10개, 가디언 개입으로 끝난 세션 1개) |
+| API 한 턴 전체 지연 · 롤플레이 v2 · 평가: 개인정보 모델(KcELECTRA, CPU) (exaone3.5:7.8b) | p50 6.2초 · p95 7.4초 (턴 12개, 가디언 개입으로 끝난 세션 0개) |
 | 서버 재시작 후 세션 유지 | 통과 (`eval/api/persistence_check.py`: 프로세스를 새로 띄운 뒤 같은 세션 조회 · 다음 턴 진행) |
 | MCP 도구 호출 | 통과 (`eval/api/mcp_check.py`: stdio 클라이언트에서 search_phishing_cases 호출) |
 | Docker | 통과 (`docker compose up` → `eval/api/http_check.py` step1 → `docker compose restart api` → step2: 재시작 후 같은 세션 조회 · 다음 턴 진행) |
