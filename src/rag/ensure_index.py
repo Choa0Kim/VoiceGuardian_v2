@@ -6,7 +6,7 @@ import os
 from .index import DEFAULT_DB, ROOT, build, collection_name
 
 CORPUS = ROOT / "eval" / "rag" / "data" / "corpus_full.jsonl"
-MODEL = os.getenv("RAG_V2_MODEL", "BAAI/bge-m3")
+MODEL = os.getenv("RAG_V2_MODEL", "jhgan/ko-sroberta-multitask")
 
 
 def main() -> None:

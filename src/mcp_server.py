@@ -17,8 +17,8 @@ from mcp.server.mcpserver import MCPServer
 
 os.environ.setdefault("EMBED_DEVICE", "cpu")
 ROOT = Path(__file__).resolve().parents[1]
-COLLECTION = os.getenv("RAG_V2_COLLECTION", "corpus-full--bge-m3--chunk")
-MODEL = os.getenv("RAG_V2_MODEL", "BAAI/bge-m3")
+COLLECTION = os.getenv("RAG_V2_COLLECTION", "corpus-full--ko-sroberta-multitask--chunk")
+MODEL = os.getenv("RAG_V2_MODEL", "jhgan/ko-sroberta-multitask")
 
 TYPES = {
     "INST": "기관 사칭 (검찰 · 경찰 · 금감원, 셀프감금 유도 포함)",

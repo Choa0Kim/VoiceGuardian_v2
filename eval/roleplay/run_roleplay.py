@@ -106,7 +106,7 @@ def main() -> None:
         with open(path, "w", encoding="utf-8") as f:
             for s in sessions:
                 rec = run_session(system, s, node, recorder)
-                rec["model"] = os.getenv("OLLAMA_MODEL", "qwen2.5:7b")
+                rec["model"] = os.getenv("OLLAMA_MODEL", "exaone3.5:7.8b")
                 f.write(json.dumps(rec, ensure_ascii=False) + "\n")
                 f.flush()
                 print(f"[{system}] {s['id']} 완료 · 턴 평균 {sum(t['sec'] for t in rec['turns']) / len(rec['turns']):.1f}초")
