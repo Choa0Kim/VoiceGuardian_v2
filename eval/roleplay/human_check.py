@@ -50,13 +50,13 @@ def agree(tag: str) -> None:
     llm = {}
     for t in {v["tag"] for v in key.values()}:
         for s in map(json.loads, open(HERE / "results" / t / "scores.jsonl", encoding="utf-8")):
-            llm[(s["system"], s["session_id"])] = s
+            llm[(t, s["system"], s["session_id"])] = s  # 태그까지 키에 넣는다 (v2.0 · v2.3에 같은 세션 이름이 있다)
     rows = list(csv.DictReader(open(d / "human_sheet.csv", encoding="utf-8-sig")))
     total = same = 0
     per = {k: [0, 0] for k, _, _ in RUBRIC}
     for row in rows:
         k = key[row["번호"]]
-        s = llm[(k["system"], k["session_id"])]
+        s = llm[(k["tag"], k["system"], k["session_id"])]
         for code, name, _ in RUBRIC:
             h = row[f"{code} {name} (1/0)"].strip()
             if h not in ("0", "1"):
@@ -67,6 +67,19 @@ def agree(tag: str) -> None:
             same += ok
             total += 1
     print(f"사람 · LLM 채점 일치: {same}/{total} = {same / max(total, 1):.2f}")
+    for system in ("before", "after"):
+        hs = ls = n = 0
+        for row in rows:
+            k = key[row["번호"]]
+            if k["system"] != system:
+                continue
+            s = llm[(k["tag"], k["system"], k["session_id"])]
+            for code, name, _ in RUBRIC:
+                h = row[f"{code} {name} (1/0)"].strip()
+                if h in ("0", "1"):
+                    hs += int(h); ls += s[code]["pass"]; n += 1
+        if n:
+            print(f"  {system}: 사람 통과율 {hs}/{n} = {hs / n:.2f} · LLM 통과율 {ls}/{n} = {ls / n:.2f}")
     for code, (a, b) in per.items():
         print(f"  {code}: {a}/{b}")
 
