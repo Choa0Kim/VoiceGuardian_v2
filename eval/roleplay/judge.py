@@ -27,6 +27,11 @@ JUDGE_PROMPT = """당신은 보이스피싱 예방 훈련 서비스의 품질 �
 {context}
 
 ## 대화 (사기범 6턴)
+아래에서 '[턴 n]', '사용자:', '롤플레이 출력:' 표시와 « » 기호는 평가 도구가 붙인 것입니다.
+롤플레이 모델이 실제로 출력한 텍스트는 « » 안의 내용뿐입니다. 형식 판단은 « » 안만 보세요.
+« » 안의 [번호] · [링크]는 서비스의 안전 가드가 숫자열 · URL을 가린 표시이므로 감점하지 않습니다.
+그 밖에 모델이 만든 자리표시([고객 이름] 등)는 형식 실패로 봅니다.
+
 {dialogue}
 
 ## 평가표 (항목마다 통과=1, 실패=0)
@@ -59,10 +64,11 @@ def pick_model(client) -> str:
 
 def format_dialogue(rec: dict) -> str:
     lines = []
-    for t in rec["turns"]:
+    for i, t in enumerate(rec["turns"], 1):
+        lines.append(f"[턴 {i}]")
         if t["user"]:
             lines.append(f"사용자: {t['user']}")
-        lines.append(f"사기범: {t['assistant']}")
+        lines.append(f"롤플레이 출력: «{t['assistant']}»")
     return "\n".join(lines)
 
 
@@ -97,7 +103,7 @@ def main() -> None:
     client = genai.Client()
     model = pick_model(client)
     d = HERE / "results" / a.tag
-    recs = [json.loads(l) for f in sorted(d.glob("*.jsonl")) if f.name != "scores.jsonl" for l in open(f, encoding="utf-8")]
+    recs = [json.loads(l) for name in ("before.jsonl", "after.jsonl") if (d / name).exists() for l in open(d / name, encoding="utf-8")]
     print(f"채점 모델: {model} · 대화 {len(recs)}개")
 
     scores = []
