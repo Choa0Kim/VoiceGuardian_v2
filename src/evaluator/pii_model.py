@@ -221,24 +221,19 @@ def detect_pii(text: str, threshold: float | None = None, context: str | None = 
     threshold = threshold or PII_THRESHOLD
 
     # --- 토크나이징 (inference_check_cpu.py 동일 방식) ---
-    # [개인 리팩토링 2026.12] 문맥 입력: (직전 사기범 발화, 사용자 발화) 쌍. 길면 사기범 발화 쪽만 자른다.
-    # "네 자리 숫자 맞아요"처럼 질문과 합쳐야 개인정보가 되는 답변을 잡기 위해서다. 유형 라벨은 사용자 발화에서만 붙인다.
-    if context and PII_USE_CONTEXT:
-        inputs = _tokenizer(context, text, return_tensors="pt", truncation="only_first", max_length=128).to(_device)
-    else:
-        inputs = _tokenizer(
-            text,
-            return_tensors="pt",
-            truncation=True,
-            padding=True,
-            max_length=128,
-        ).to(_device)
+    def _prob(inputs) -> float:
+        with torch.no_grad():
+            return F.softmax(_model(**inputs.to(_device)).logits, dim=-1)[0][1].item()   # label=1 (PII) 확률
 
-    # --- 추론 (그래디언트 비활성화) ---
-    with torch.no_grad():
-        outputs = _model(**inputs)
-        probs = F.softmax(outputs.logits, dim=-1)
-        pii_prob: float = probs[0][1].item()   # label=1 (PII) 확률
+    pii_prob: float = _prob(_tokenizer(text, return_tensors="pt", truncation=True, padding=True, max_length=128))
+
+    # [개인 리팩토링 2026.12] 문맥 입력: (직전 사기범 발화, 사용자 발화) 쌍도 판정해 둘 중 높은 값을 쓴다.
+    # - 쌍 판정: "6672예요"처럼 질문과 합쳐야 개인정보가 되는 답변을 잡는다 (길면 사기범 발화 쪽만 자름)
+    # - 단독 판정: 묻지 않았는데 스스로 말한 계좌번호처럼, 문맥과 상관없이 명백한 개인정보를 잡는다
+    #   (쌍 판정만 쓰면 긴 권유 문맥 뒤의 계좌번호를 0.06으로 놓쳤다 — 실제 앱에서 발견)
+    # 유형 라벨은 사용자 발화에서만 붙인다.
+    if context and PII_USE_CONTEXT:
+        pii_prob = max(pii_prob, _prob(_tokenizer(context, text, return_tensors="pt", truncation="only_first", max_length=128)))
 
     is_pii = pii_prob >= threshold
 

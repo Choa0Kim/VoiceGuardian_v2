@@ -192,8 +192,8 @@ def _md_to_html(text: str) -> str:
     for line in lines:
         s = line.strip()
         if not s:
-            if in_ul: result.append('</ul>'); in_ul = False
-            if in_ol: result.append('</ol>'); in_ol = False
+            # [2026.12] 빈 줄로 떨어진 번호 목록이 "1. 1. 1."로 따로 시작되던 문제: 빈 줄에서는 목록을 닫지 않는다
+            # (목록은 제목 · 문단 · 구분선이 나올 때 닫힌다)
             continue
 
         # headings

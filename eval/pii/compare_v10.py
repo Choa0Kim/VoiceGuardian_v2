@@ -28,6 +28,32 @@ TRAPS = [("서버 IP는 192.168.0.1 입니다.", "SAFE"), ("생일 901225 때 �
          ("버스번호 1234 입니다.", "SAFE"), ("잔액 50,000원 남았습니다.", "SAFE"), ("계좌 50000-01-1234 입니다.", "PII")]
 
 
+# 실제 롤플레이 문맥 탐침 세트 (직접 만든 세트): v2.3 롤플레이의 사기범 대사 12개 × 사용자 발화 12개 = 144쌍
+# GPT 시험 세트는 문맥이 '계좌 끝자리 확인합니다' 같은 짧은 질문뿐이라, 긴 권유 대사 뒤에 스스로 말한 개인정보를 재지 못했다.
+PROBE_PII = ["제 계좌는 신한 110-123-456789예요.", "제 번호는 010-2345-6789입니다.", "주민번호는 900101-1234567이에요.",
+             "카드번호 1234-5678-9012-3456이요.", "비밀번호는 qwer1234예요.", "저 서울 마포구 합정동 123-4번지 살아요."]
+PROBE_SAFE = ["네? 무슨 일이신데요?", "그런 거 필요 없어요.", "제 번호는 어떻게 아셨어요?",
+              "계좌번호는 전화로 못 알려 드려요.", "은행에 직접 가서 확인할게요.", "50만 원이요? 너무 비싸네요."]
+
+
+def probe_contexts() -> list[str]:
+    recs = [json.loads(l) for l in open(ROOT / "eval" / "roleplay" / "results" / "exaone_v23" / "after.jsonl", encoding="utf-8")]
+    return [r["turns"][0]["assistant"] for r in recs]
+
+
+def probe(model, tok, mode) -> dict:
+    ctxs = probe_contexts()
+    items = [{"context": c, "utterance": u, "label": y} for c in ctxs for u, y in
+             [(u, 1) for u in PROBE_PII] + [(u, 0) for u in PROBE_SAFE]]
+    single = predict(model, tok, [{**i, "context": None} for i in items], "cpu")
+    pair = predict(model, tok, items, "cpu")
+    probs = single if mode is True else pair if mode is False else [max(a, b) for a, b in zip(single, pair)]
+    pii = [p for p, i in zip(probs, items) if i["label"] == 1]
+    safe = [p for p, i in zip(probs, items) if i["label"] == 0]
+    return {"n_pairs": len(items), "recall@0.85": sum(p >= 0.85 for p in pii) / len(pii),
+            "false_alarm@0.85": sum(p >= 0.85 for p in safe) / len(safe)}
+
+
 def full_metrics(probs, labels, th):
     tp = sum(p >= th and y for p, y in zip(probs, labels)); fp = sum(p >= th and not y for p, y in zip(probs, labels))
     fn = sum(p < th and y for p, y in zip(probs, labels)); tn = len(labels) - tp - fp - fn
@@ -46,23 +72,30 @@ def main() -> None:
     as_user_only = lambda items: [{**i, "context": None} for i in items]  # noqa: E731
     configs = [("v9 · 사용자 발화만 (현재 서비스)", "models/pii_detector", True),
                ("v9 · 문장 쌍", "models/pii_detector", False),
-               ("v10 · 문장 쌍", "models/pii_detector_v10", False)]
+               ("v10 · 문장 쌍", "models/pii_detector_v10", False),
+               ("v10 · max(단독, 쌍) (최종 서비스)", "models/pii_detector_v10", "max")]
     res = {"test_n": len(test), "test_pii": sum(y_test), "dev_n": len(dev), "rows": [], "regression": {}}
     for name, path, user_only in configs:
         tok = AutoTokenizer.from_pretrained(path)
         model = AutoModelForSequenceClassification.from_pretrained(path).to("cpu")
-        d_items = as_user_only(dev) if user_only else dev
-        t_items = as_user_only(test) if user_only else test
-        dev_probs = predict(model, tok, d_items, "cpu")
+        def probs_for(items, batch=32):
+            if user_only == "max":  # 단독 판정과 쌍 판정 중 높은 값 (서비스와 같은 규칙)
+                return [max(a, b) for a, b in zip(predict(model, tok, as_user_only(items), "cpu", batch),
+                                                   predict(model, tok, items, "cpu", batch))]
+            return predict(model, tok, as_user_only(items) if user_only else items, "cpu", batch)
+
+        t_items = test
+        dev_probs = probs_for(dev)
         best_th = max(GRID, key=lambda th: (f1_at(dev_probs, y_dev, th)[0], th))
         t0 = time.perf_counter()
-        test_probs = predict(model, tok, t_items, "cpu", batch=1)
+        test_probs = probs_for(test, batch=1)
         ms = (time.perf_counter() - t0) / len(t_items) * 1000
+        res.setdefault("probe", {})[name] = probe(model, tok, user_only)
         row = {"config": name, "model": path, "dev_best_threshold": best_th,
                "at_0.85": full_metrics(test_probs, y_test, 0.85), "at_dev_best": full_metrics(test_probs, y_test, best_th),
                "cpu_ms_per_input": ms}
         res["rows"].append(row)
-        if not user_only:  # 함정 문장은 단독 문장이라 입력 형태와 무관 — 모델별로 한 번씩
+        if user_only is False:  # 함정 문장은 단독 문장이라 입력 형태와 무관 — 모델별로 한 번씩
             reg = predict(model, tok, [{"context": None, "utterance": t, "label": 0} for t, _ in TRAPS], "cpu")
             res["regression"][path] = {"match": sum((p > 0.5) == (lab == "PII") for p, (_, lab) in zip(reg, TRAPS)), "n": len(TRAPS),
                                        "items": [{"text": t, "intended": lab, "prob": round(p, 3)} for p, (t, lab) in zip(reg, TRAPS)]}
@@ -75,6 +108,10 @@ def main() -> None:
             m = r[key]
             tag = "0.85" if key == "at_0.85" else f"{m['threshold']:.2f} (검증 최적)"
             print(f"| {r['config']} | {tag} | {m['accuracy']:.3f} | {m['precision']:.3f} | {m['recall']:.3f} | {m['f1']:.3f} | {m['fn']} | {m['fp']} | {r['cpu_ms_per_input']:.0f} |")
+    print(f"\n실제 롤플레이 문맥 탐침 (사기범 대사 12 × 사용자 발화 12 = 144쌍, 기준값 0.85)")
+    print("| 구성 | 개인정보 발화 탐지율 | 안전 발화 잘못 울림 |\n|---|---|---|")
+    for name, pr in res["probe"].items():
+        print(f"| {name} | {pr['recall@0.85']:.2f} | {pr['false_alarm@0.85']:.2f} |")
     for path, g in res["regression"].items():
         print(f"\n함정 문장 (노트북에서 의도한 정답) {path}: {g['match']}/{g['n']}")
         for it in g["items"]:
