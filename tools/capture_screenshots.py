@@ -70,7 +70,8 @@ BEFORE_MMD = """flowchart TB
   G1 --> L1[Claude API]
 """
 AFTER_MMD = """flowchart TB
-  UI2[클라이언트 / Streamlit] --> API[FastAPI]
+  UI2[HTTP 클라이언트<br/>Swagger · curl 등] --> API[FastAPI]
+  ST[Streamlit 화면<br/>팀 버전 그대로] -.->|그래프 직접 호출<br/>메모리 저장| G2
   MCPc[MCP 클라이언트] --> MCP[MCP 서버]
   API --> G2[LangGraph<br/>Roleplay v2 · 출력 가드 · 가디언 출처 연결]
   G2 --> S2[(SQLite 세션<br/>재시작해도 이어짐)]

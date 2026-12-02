@@ -20,7 +20,8 @@ h2{font-size:17px;margin:22px 0 10px;color:#374151}
   G1 --&gt; L1[Claude API]
 </pre></div>
 <div class="col"><h2>개인 리팩토링 (2026.12)</h2><pre class="mermaid">flowchart TB
-  UI2[클라이언트 / Streamlit] --&gt; API[FastAPI]
+  UI2[HTTP 클라이언트&lt;br/&gt;Swagger · curl 등] --&gt; API[FastAPI]
+  ST[Streamlit 화면&lt;br/&gt;팀 버전 그대로] -.-&gt;|그래프 직접 호출&lt;br/&gt;메모리 저장| G2
   MCPc[MCP 클라이언트] --&gt; MCP[MCP 서버]
   API --&gt; G2[LangGraph&lt;br/&gt;Roleplay v2 · 출력 가드 · 가디언 출처 연결]
   G2 --&gt; S2[(SQLite 세션&lt;br/&gt;재시작해도 이어짐)]
