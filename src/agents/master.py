@@ -185,11 +185,15 @@ def master_node(state: VoiceGuardianState) -> dict:
     
     # 3. Guardian 후 복귀 → 같은 사례, 다른 접근법으로 시나리오 재개
     if current_phase == "guardian":
-        return _generate_instruction(
+        result = _generate_instruction(
             state, "after_guardian",
             next_phase="roleplay",
             conversation_context=conversation_context,
         )
+        # [개인 리팩토링 2026.12] '새로운 뉴스 사례'를 지시만 하고 검색은 다시 하지 않던 문제 수정:
+        # 롤플레이 v2가 이미 쓴 기사를 빼고 다시 검색하도록 표시한다.
+        result["refresh_cases"] = True
+        return result
     
     # 4. 롤플레이 진행 중: 사용자 응답 처리
     if current_phase == "roleplay" and user_input:

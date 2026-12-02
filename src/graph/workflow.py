@@ -8,7 +8,13 @@ from langgraph.checkpoint.memory import InMemorySaver
 
 from .state import VoiceGuardianState, validate_state
 from ..agents.master import master_node, route_from_master
-from ..agents.roleplay_agent import roleplay_node
+import os
+
+from ..agents.roleplay_agent import roleplay_node as roleplay_node_v1
+from ..agents.roleplay_v2 import roleplay_v2_node
+
+# [개인 리팩토링 2026.12] ROLEPLAY_VERSION=v1이면 팀 롤플레이, v2(기본)면 RAG v2 롤플레이
+roleplay_node = roleplay_node_v1 if os.getenv("ROLEPLAY_VERSION", "v2") == "v1" else roleplay_v2_node
 from ..agents.evaluator import evaluate_node, route_from_evaluator
 from ..agents.guardian import guardian_node, route_from_guardian
 
