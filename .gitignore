@@ -20,3 +20,12 @@ workflow_graph.mmd
 
 frontend/
 models/
+
+# ---- 개인 리팩토링(2026.12) ----
+# 개인 작업 문서(지원 정보 포함)는 공개 저장소에 올리지 않는다
+VoiceGuardian_리팩토링_인계문서.md
+.venv*/
+.ipynb_checkpoints/
+# 새로 만드는 인덱스·모델 캐시 (팀 원본 Data/chroma_db 는 '전' 기준선으로 유지)
+Data/chroma_v2/
+eval/.cache/
