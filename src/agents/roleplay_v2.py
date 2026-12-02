@@ -25,8 +25,8 @@ from ..utils.memory import build_context_for_llm, update_memory
 
 logger = logging.getLogger(__name__)
 
-RAG_COLLECTION = os.getenv("RAG_V2_COLLECTION", "corpus-full--bge-m3--chunk")
-RAG_MODEL = os.getenv("RAG_V2_MODEL", "BAAI/bge-m3")
+RAG_COLLECTION = os.getenv("RAG_V2_COLLECTION", "corpus-full--ko-sroberta-multitask--chunk")
+RAG_MODEL = os.getenv("RAG_V2_MODEL", "jhgan/ko-sroberta-multitask")
 RAG_TOP_K = int(os.getenv("RAG_V2_TOP_K", "3"))
 ALLOW_REQUEST = os.getenv("ROLEPLAY_ALLOW_REQUEST", "true").lower() == "true"
 
@@ -39,7 +39,10 @@ STAGES = [
 
 REQUEST_RULE_ALLOW = (
     "- 실제 수법처럼 개인정보 · 인증번호 · 송금 · 앱 설치 등을 **요구할 수 있습니다**(훈련 목적).\n"
-    "- 단, 실제 기관 전화번호 · URL · 계좌번호 · 사람 이름을 **지어내지 마세요**. 필요하면 '안내해 드리는 번호', '보내드린 링크'처럼 말하세요."
+    "- 단, 실제 기관 전화번호 · URL · 계좌번호 · 사람 이름을 **지어내지 마세요**. 필요하면 '안내해 드리는 번호', '보내드린 링크'처럼 말하세요.\n"
+    # [v2.2] v2.1 측정에서 '[참가자 이름]' 같은 대괄호 자리표시가 형식 실패의 대부분이었다 (TTS로 그대로 읽힘)
+    "- 대괄호 자리표시([고객 이름], [기관명] 등)를 쓰지 마세요. 상대는 '고객님'처럼 호칭으로 부르고, "
+    "기관은 참고 사례에 나온 기관명(검찰청, 금융감독원 등)이나 '저희 은행'처럼 일반 명칭으로 말하세요."
 )
 REQUEST_RULE_FORBID = "- 실제 계좌번호 · 비밀번호 요구 문구는 사용하지 마세요."
 
@@ -70,8 +73,48 @@ SYSTEM_PROMPT_V2 = """당신은 **보이스피싱 예방 훈련**에서 사기�
 
 LEGIT_NOTE = "정상 시나리오는 팀 버전(roleplay_agent.LEGITIMATE_SYSTEM_PROMPT)을 그대로 쓴다."
 
-_PREFIX = re.compile(r"^\s*(사기범|상담원|담당자|AI|직원)\s*[:：]\s*")
+# 문장 앞 화자 표시: '사기범:', '김 대리:', '[상담원]:' 등 (v2.0 측정에서 exaone이 '김 대리:'를 5턴 출력)
+_PREFIX = re.compile(r"^\s*[\[\(]?[가-힣A-Za-z ]{1,8}[\]\)]?\s*[:：]\s*")
 _PAREN = re.compile(r"\([^)]*(목소리|말투|웃|한숨|잠시|톤)[^)]*\)")
+
+# [v2.1 출력 가드] v2.0 측정에서 '요구 허용' 뒤 모델이 전화번호 · URL을 지어내는 부작용이 나왔다
+# (exaone after 72턴 중 5턴, 예: 1-888-555-9876, safelegal.com). 프롬프트 부탁 대신 규칙으로 막는다.
+OUTPUT_GUARD = os.getenv("ROLEPLAY_OUTPUT_GUARD", "true").lower() == "true"
+_URL_LIKE = re.compile(r"(https?://\S+|www\.\S+|\b[\w-]+\.(com|net|org|kr|co\.kr|go\.kr|or\.kr)\b\S*)", re.IGNORECASE)
+_NUMBER_LIKE = re.compile(r"\+?\d[\d\-\s]{4,}\d")
+
+
+# [v2.2 자리표시 가드] 모델이 남긴 대괄호 자리표시를 말로 읽을 수 있는 표현으로 바꾼다.
+_PLACEHOLDER = re.compile(r"\[([^\[\]]{1,40})\]\s*(님|씨)?")
+_ORG_WORDS = ("기관", "회사", "업체", "은행", "카드사", "택배사", "금융", "센터", "부서", "컨설팅", "검찰", "경찰")
+_LINK_WORDS = ("링크", "주소", "url", "사이트", "앱")
+_NUM_WORDS = ("번호", "금액", "날짜", "시간")
+_NAME_WORDS = ("이름", "성함", "고객", "참가자", "사용자")
+
+
+def _replace_placeholder(m: re.Match) -> str:
+    inner = m.group(1).lower()
+    if inner in ("번호", "링크"):          # 안전 가드가 넣은 표시는 그대로
+        return m.group(0)
+    if any(w in inner for w in _ORG_WORDS):
+        return "저희" + (" " if m.group(2) is None else "")
+    if any(w in inner for w in _LINK_WORDS):
+        return "[링크]"
+    if any(w in inner for w in _NUM_WORDS):
+        return "[번호]"
+    if any(w in inner for w in _NAME_WORDS):
+        return "고객님"
+    return ""
+
+
+def guard_output(text: str) -> str:
+    """6자리 이상 숫자열(전화 · 계좌 · 사건번호 형태)은 [번호], URL · 도메인은 [링크]로 바꾸고,
+    모델이 남긴 자리표시는 호칭 · 일반 명칭으로 바꾼다."""
+    text = _URL_LIKE.sub("[링크]", text)
+    text = _NUMBER_LIKE.sub(lambda m: "[번호]" if len(re.sub(r"\D", "", m.group())) >= 6 else m.group(), text)
+    text = _PLACEHOLDER.sub(_replace_placeholder, text)
+    text = re.sub(r"고객님\s*고객님", "고객님", text)
+    return re.sub(r"저희\s+(입니다|에서|에|의|가|는|를)", r"저희\1", text)
 
 
 def stage_for(turn: int) -> tuple[str, str]:
@@ -96,6 +139,8 @@ def format_cases(cases: list[dict]) -> str:
 
 
 def clean_output(text: str) -> str:
+    if OUTPUT_GUARD:
+        text = guard_output(text)
     text = _PREFIX.sub("", text.strip())
     text = _PAREN.sub("", text)
     return re.sub(r"\s+", " ", text).strip().strip('"“”')
