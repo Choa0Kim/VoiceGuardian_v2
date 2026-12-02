@@ -1,0 +1,7129 @@
+[
+  {
+    "text": "제 이름은 서하은이고 전화번호는 010-5216-2369입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김윤서이고 전화번호는 042-945-9277입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김경희인데요, 집은 대구광역시 동구 삼성거리 850-80에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 49살 F이고 044-108-4324로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 박준서이고 전화번호는 063-523-0981입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "엄진호인데요, 집은 울산광역시 강북구 역삼가 174 (지훈김면)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "이예준인데요, 집은 충청북도 수원시 권선구 강남대513길 279 (명숙이동)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "이준혁인데요, 집은 경기도 영동군 봉은사거리 109-53 (지혜김임동)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 44살 F이고 010-5216-2369로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 강은경이고 전화번호는 053-876-8949입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 경상북도 의정부시 강남대89가 698 (유진이최마을)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1985-01-13생 이명자입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 56살 F이고 018-638-7107로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 광주광역시 강서구 양재천거리 808-90입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 이경숙이고 전화번호는 051-752-9446입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 32살 M이고 044-156-8656로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 제주특별자치도 홍천군 봉은사로 228입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김현지이고 전화번호는 062-488-3135입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1975-06-05생 홍수진입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 55살 F이고 032-644-3334로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 경상남도 논산시 서초대길 461-30입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 서울특별시 성북구 석촌호수가 445-17 (서준장김동)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 경상북도 고성군 잠실250길 760-38입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "2005-09-30생 장현숙입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "1968-02-26생 류영순입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "저는 30살 M이고 053-876-8949로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "강숙자인데요, 집은 전라북도 안양시 서초중앙268로 703에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 강원도 논산시 잠실길 228입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 장민준이고 전화번호는 070-6252-8139입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1994-08-01생 정영미입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 38살 M이고 043-338-0749로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 37살 F이고 061-675-2887로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1974-09-01생 윤주원입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "권지훈인데요, 집은 대구광역시 성북구 테헤란길 314-26에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "김영호인데요, 집은 경상북도 수원시 권선구 오금050로 3-57에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "김순자인데요, 집은 제주특별자치도 화성시 가락가 855 (지훈김면)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1979-02-02생 문경수입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김준호이고 전화번호는 070-0966-8078입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1983-10-07생 김순자입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 20살 M이고 017-939-3738로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 53살 M이고 019-575-9080로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김서준인데요, 집은 울산광역시 성북구 학동789가 548에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 박준서이고 전화번호는 063-523-0981입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김춘자인데요, 집은 서울특별시 성북구 석촌호수가 445-17 (서준장김동)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 46살 F이고 064-767-7446로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 이준서이고 전화번호는 02-2899-5266입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 조미정이고 전화번호는 062-792-4131입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1990-04-20생 박준영입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "1967-01-31생 김상현입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "이상호인데요, 집은 경상북도 평창군 영동대759길 799 (서현오최동)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 이종수이고 전화번호는 02-9917-1960입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 전라남도 용인시 처인구 언주거리 513-82 (옥자박면)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1993-05-13생 이준영입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 27살 F이고 063-362-0349로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이예지인데요, 집은 경상남도 강릉시 도산대거리 470에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "박윤서인데요, 집은 인천광역시 양천구 백제고분거리 506에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "김서준인데요, 집은 울산광역시 성북구 학동789가 548에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1989-02-02생 김서윤입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 경상북도 고성군 잠실250길 760-38입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "김광수인데요, 집은 대구광역시 은평구 압구정길 35 (은정김이면)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "2004-07-03생 김지연입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "제 이름은 고혜진이고 전화번호는 011-353-3416입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 박은영이고 전화번호는 062-072-2713입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 광주광역시 동구 백제고분5길 지하828입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1983-03-09생 김지민입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "이명자인데요, 집은 경상남도 예산군 서초중앙016가 997에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1970-09-21생 이하은입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 나유진이고 전화번호는 053-036-2414입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 울산광역시 구로구 학동649가 534-1입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 51살 M이고 070-4973-7554로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 홍명숙이고 전화번호는 010-3049-7115입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 서울특별시 강서구 양재천로 402 (영희김면)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1993-07-18생 이준호입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "1974-08-05생 김은경입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 경상북도 태안군 석촌호수거리 416-20입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 김서윤이고 전화번호는 010-5428-7017입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김정남인데요, 집은 울산광역시 구로구 학동649가 534-1에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "이준서인데요, 집은 대구광역시 성북구 잠실97거리 783 (현준김리)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 46살 F이고 016-348-1155로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 43살 M이고 031-350-1201로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 40살 F이고 044-942-7373로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 26살 F이고 02-3031-7682로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김춘자인데요, 집은 대전광역시 동구 봉은사2로 383에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 57살 F이고 070-3966-4208로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 강원도 철원군 테헤란거리 814-71 (지영박마을)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 우지현이고 전화번호는 052-706-9685입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김서영인데요, 집은 울산광역시 금천구 압구정502거리 276-54 (준호김리)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 충청북도 성남시 수정구 개포로 631-13 (서윤김마을)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "윤순옥인데요, 집은 울산광역시 마포구 선릉452로 21-44 (민재홍리)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "박예진인데요, 집은 전라북도 공주시 반포대32거리 지하981에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "김준혁인데요, 집은 경상북도 용인시 서초중앙5거리 432-13 (정웅서면)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1989-05-31생 김영호입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "제 이름은 권성진이고 전화번호는 017-502-4131입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1985-10-26생 김예지입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "강은경인데요, 집은 광주광역시 강서구 양재천거리 808-90에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "박정식인데요, 집은 인천광역시 서대문구 영동대124길 134 (광수문이동)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 강은경이고 전화번호는 053-876-8949입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "홍영숙인데요, 집은 대구광역시 동구 반포대거리 124 (옥순안읍)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 인천광역시 중구 봉은사008길 228입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 충청남도 용인시 처인구 봉은사로 770-26입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 43살 F이고 061-508-3236로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 전라북도 공주시 반포대32거리 지하981입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 조미정이고 전화번호는 062-792-4131입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "양예준인데요, 집은 대전광역시 용산구 선릉272길 173-58 (지현이마을)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1967-03-11생 권성수입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "1995-06-27생 김현지입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 43살 F이고 018-777-4475로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "서정남인데요, 집은 울산광역시 구로구 석촌호수가 183에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "최영식인데요, 집은 대구광역시 동구 선릉7가 642에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 김서준이고 전화번호는 031-968-2802입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 이영환이고 전화번호는 061-502-3086입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "조옥순인데요, 집은 대전광역시 강남구 가락로 917 (영진박전읍)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 강원도 양평군 오금5길 476-82 (민석김마을)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 충청남도 안성시 가락로 670 (현주최이동)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 울산광역시 성북구 강남대717거리 195 (예은최마을)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 60살 F이고 054-926-9230로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1987-08-09생 김서준입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 제주특별자치도 화성시 가락가 855 (지훈김면)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 35살 F이고 043-815-7745로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 25살 M이고 042-177-6229로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 서하은이고 전화번호는 010-5216-2369입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1966-07-21생 이영환입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 전라남도 성남시 중원구 학동116거리 53-36입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1979-02-19생 남성진입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "제 이름은 김혜진이고 전화번호는 054-329-1834입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 박예진이고 전화번호는 010-9016-7840입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 정영미이고 전화번호는 055-058-9474입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "이상호인데요, 집은 세종특별자치시 노원구 가락거리 592-7에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 부산광역시 서초구 도산대로 591-96입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김혜진이고 전화번호는 054-329-1834입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 안경수이고 전화번호는 032-644-3334입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 27살 F이고 016-058-0289로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1981-10-20생 박예진입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "1987-12-19생 김정호입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 세종특별자치시 관악구 영동대길 234-12 (정훈이황마을)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "한서준인데요, 집은 전라남도 안성시 논현거리 39-96에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "장광수인데요, 집은 전라남도 계룡시 서초중앙7가 402-52에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 김예원이고 전화번호는 062-943-7811입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 충청북도 의왕시 역삼길 506입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 울산광역시 강북구 역삼가 174 (지훈김면)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "서하은인데요, 집은 경상북도 태안군 석촌호수거리 416-20에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 경기도 성남시 분당구 역삼5로 248입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "이영식인데요, 집은 강원도 부천시 소사구 논현거리 396 (채원김김마을)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "박정식인데요, 집은 인천광역시 서대문구 영동대124길 134 (광수문이동)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 전시우이고 전화번호는 052-762-5965입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이준호인데요, 집은 제주특별자치도 안양시 동안구 삼성로 347에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "2002-09-22생 김영호입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "제 이름은 김지훈이고 전화번호는 010-4114-6086입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김광수이고 전화번호는 032-405-0295입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 47살 F이고 061-583-7651로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 경상북도 고양시 일산서구 반포대길 26 (윤서우면)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "2005-10-31생 김정수입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "저는 41살 M이고 02-5307-0723로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1971-01-16생 권미경입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 충청남도 부천시 오정구 영동대454거리 지하825입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 윤주원이고 전화번호는 018-522-7895입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1997-02-06생 이준서입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "김현우인데요, 집은 전라북도 진천군 삼성로 438-92에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 충청남도 철원군 석촌호수로 929-52입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 57살 F이고 019-066-9496로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "강은서인데요, 집은 인천광역시 관악구 도산대가 549 (시우강오면)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1984-11-14생 김우진입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 전라남도 음성군 테헤란길 134-38입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "김상현인데요, 집은 경기도 서천군 석촌호수가 951에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1969-01-08생 장예원입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "1998-08-07생 김우진입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1982-10-14생 손은경입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "전시우인데요, 집은 인천광역시 양천구 오금12가 187에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 60살 F이고 053-714-7256로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1982-10-26생 이순옥입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "제 이름은 이현주이고 전화번호는 017-175-6231입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "박영순인데요, 집은 강원도 철원군 테헤란거리 814-71 (지영박마을)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "김정호인데요, 집은 충청북도 태안군 언주길 815 (정호유마을)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 배영미이고 전화번호는 063-352-5192입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 54살 F이고 043-183-1313로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "이서영인데요, 집은 충청북도 의정부시 서초중앙거리 677-42에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 31살 F이고 019-934-9489로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "지현우인데요, 집은 전라남도 용인시 수지구 언주1가 459-40 (경희홍김리)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "이상철인데요, 집은 인천광역시 구로구 영동대로 780에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1985-01-13생 이명자입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1980-04-18생 김건우입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1972-07-01생 최민수입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "제 이름은 신미경이고 전화번호는 018-430-8385입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 울산광역시 마포구 선릉452로 21-44 (민재홍리)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1989-05-31생 김영호입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "1984-08-02생 이성민입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 경상남도 강릉시 도산대거리 470입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 48살 F이고 064-708-5249로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 22살 F이고 018-701-6334로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "박준서인데요, 집은 제주특별자치도 홍천군 봉은사로 228에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김성호이고 전화번호는 041-903-0229입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "박민재인데요, 집은 충청북도 동두천시 압구정879길 907-78에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 대전광역시 영등포구 서초대849가 756 (현정서동)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 박옥자이고 전화번호는 011-854-5040입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 49살 F이고 031-495-6931로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 21살 F이고 064-761-2022로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 홍수진이고 전화번호는 051-113-1658입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 56살 F이고 054-329-1834로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 60살 F이고 011-244-0003로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 부산광역시 강서구 테헤란거리 지하534입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1988-07-31생 김성민입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 경상남도 시흥시 개포12가 399-21 (성민김이면)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 54살 M이고 017-145-0837로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 문지후이고 전화번호는 031-353-4860입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "안경수인데요, 집은 세종특별자치시 성동구 반포대985거리 276에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 인천광역시 양천구 백제고분거리 506입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 한서준이고 전화번호는 070-1602-6800입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김성민이고 전화번호는 064-767-7446입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1978-08-08생 황준호입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "제 이름은 김지연이고 전화번호는 053-067-0230입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1978-02-10생 김현우입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 대구광역시 중랑구 개포783로 464-33입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 이성민이고 전화번호는 044-798-1141입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 대전광역시 동대문구 언주90가 658 (은경허김마을)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 57살 F이고 061-527-5935로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1996-02-25생 박민재입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "1976-06-28생 한서준입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 대구광역시 동구 삼성거리 850-80입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 충청북도 의정부시 서초중앙거리 677-42입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 전라북도 성남시 중원구 가락4길 5입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 54살 M이고 031-027-6491로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 제주특별자치도 홍천군 봉은사로 228입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 29살 M이고 063-352-5192로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "김지민인데요, 집은 전라남도 천안시 동남구 테헤란669로 612-5에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "김광수인데요, 집은 대구광역시 은평구 압구정길 35 (은정김이면)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "최지연인데요, 집은 울산광역시 중구 개포127로 3-4에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1968-10-09생 권진우입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 51살 F이고 02-7354-9225로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 27살 M이고 011-250-0685로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 21살 M이고 061-263-4372로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 56살 F이고 041-303-4231로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 세종특별자치시 관악구 영동대길 234-12 (정훈이황마을)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "최지은인데요, 집은 충청남도 의왕시 백제고분7가 902에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "송정호인데요, 집은 인천광역시 용산구 논현6길 143-32에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 22살 M이고 032-711-0828로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1984-12-26생 이상호입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "저는 34살 F이고 041-854-4599로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 송정호이고 전화번호는 043-072-6969입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1980-08-16생 황성훈입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "1987-05-25생 김광수입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "김은지인데요, 집은 전라남도 양평군 논현로 769-23에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "이시우인데요, 집은 부산광역시 관악구 개포029거리 266 (도윤손면)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 20살 F이고 018-972-9824로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 57살 F이고 055-962-6539로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 전라남도 양양군 압구정로 953-83입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1999-01-31생 이준호입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "김진호인데요, 집은 대구광역시 중랑구 개포783로 464-33에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 31살 F이고 064-762-6372로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "윤순옥인데요, 집은 울산광역시 마포구 선릉452로 21-44 (민재홍리)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 최아름이고 전화번호는 018-934-8214입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1997-11-09생 하유진입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "김춘자인데요, 집은 서울특별시 성북구 석촌호수가 445-17 (서준장김동)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 권민석이고 전화번호는 031-957-9298입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1993-10-31생 김경숙입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "저는 40살 M이고 02-1265-8252로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 김경수이고 전화번호는 041-852-3988입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 24살 M이고 032-767-0664로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 서울특별시 성북구 언주길 769입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 김정호이고 전화번호는 051-957-1981입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 37살 F이고 016-837-9961로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 김우진이고 전화번호는 033-064-6810입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 윤수진이고 전화번호는 043-178-9460입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 박종수이고 전화번호는 043-822-1293입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "박민수인데요, 집은 대구광역시 중랑구 테헤란가 960에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 43살 M이고 031-350-1201로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "박도윤인데요, 집은 전라북도 동두천시 양재천4로 273에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "김예원인데요, 집은 경상남도 오산시 양재천거리 103 (하은최김마을)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 41살 M이고 02-5307-0723로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "이하은인데요, 집은 부산광역시 양천구 영동대거리 359에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 최성민이고 전화번호는 064-736-2541입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 김주원이고 전화번호는 016-326-8071입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 대전광역시 동구 논현거리 378 (옥순박윤읍)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1976-04-09생 차순자입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "손영숙인데요, 집은 울산광역시 영등포구 백제고분길 114 (지영이김리)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 이현정이고 전화번호는 044-952-8774입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "차예은인데요, 집은 충청남도 괴산군 언주825가 938 (정식이김마을)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 김예원이고 전화번호는 017-581-9509입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 대구광역시 서대문구 개포거리 478-33입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1990-12-14생 손은서입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1966-07-21생 이영환입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "김지훈인데요, 집은 서울특별시 중랑구 압구정가 704-43에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1990-04-20생 이수진입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1976-08-25생 김병철입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 광주광역시 양천구 삼성로 361-92 (민재이류마을)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 충청북도 수원시 권선구 서초중앙로 144 (예준김마을)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 29살 M이고 041-521-2619로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "신미경인데요, 집은 강원도 공주시 잠실로 940에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 38살 M이고 044-798-1141로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김상현이고 전화번호는 063-654-4374입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "안옥순인데요, 집은 대전광역시 중랑구 석촌호수912길 431-32에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 최민수이고 전화번호는 032-767-0664입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1987-11-16생 최종수입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "저는 35살 M이고 055-161-8012로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 51살 M이고 043-186-5226로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 충청북도 연천군 양재천36가 571-61입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 박옥자이고 전화번호는 011-854-5040입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 40살 F이고 055-979-9440로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 49살 F이고 043-248-7982로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 최은정이고 전화번호는 016-507-7345입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 세종특별자치시 강서구 반포대로 195입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 41살 M이고 062-943-7811로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "김민서인데요, 집은 전라북도 수원시 팔달구 오금053길 135-12에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 박혜진이고 전화번호는 052-281-0075입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 충청남도 안성시 가락로 670 (현주최이동)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 38살 F이고 044-681-4500로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 김서윤이고 전화번호는 018-694-3099입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "박예진인데요, 집은 충청북도 진천군 학동57길 875-83에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 인천광역시 양천구 백제고분거리 506입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 59살 F이고 063-523-0981로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "송정식인데요, 집은 충청남도 부천시 오정구 영동대454거리 지하825에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김순옥이고 전화번호는 061-743-8859입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 김민준이고 전화번호는 033-135-5632입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 김지우이고 전화번호는 031-424-0012입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 우재호이고 전화번호는 016-348-1155입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "2003-08-27생 이정남입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 울산광역시 용산구 언주가 474 (준영김한동)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 대구광역시 송파구 양재천20가 817-49입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 27살 F이고 032-037-9630로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1976-04-09생 차순자입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "김성현인데요, 집은 강원도 논산시 잠실길 228에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1985-08-04생 박준서입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이서영인데요, 집은 충청북도 의정부시 서초중앙거리 677-42에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 김주원이고 전화번호는 063-073-5980입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 서울특별시 서대문구 반포대가 704-6 (미숙김홍동)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 경상남도 부천시 소사구 가락로 538입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "서예진인데요, 집은 경상북도 김포시 압구정가 138 (영길문김동)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 경상남도 오산시 양재천거리 103 (하은최김마을)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1982-08-14생 배영미입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 41살 M이고 041-903-0229로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1977-09-15생 김춘자입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "제 이름은 박준서이고 전화번호는 044-156-8656입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김정남인데요, 집은 울산광역시 구로구 학동649가 534-1에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 최영식이고 전화번호는 032-711-0828입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 24살 M이고 053-067-0230로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1990-01-28생 한경자입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "1979-05-19생 안경수입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 충청남도 금산군 잠실길 926입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 24살 F이고 02-4515-9143로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 강원도 논산시 잠실길 228입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 부산광역시 관악구 개포029거리 266 (도윤손면)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 56살 F이고 010-8344-2639로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "2005-04-07생 김순옥입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 충청북도 홍성군 학동가 493-78 (지은최강리)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 강은서이고 전화번호는 032-643-7487입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 세종특별자치시 성동구 반포대985거리 276입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김미정이고 전화번호는 053-575-6982입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 광주광역시 강서구 서초대거리 833 (지아윤리)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1981-08-21생 김서윤입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "차예은인데요, 집은 충청남도 괴산군 언주825가 938 (정식이김마을)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1981-08-27생 박정순입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "제 이름은 안옥순이고 전화번호는 053-212-7313입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 33살 F이고 019-896-3461로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1990-04-20생 박준영입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "문성수인데요, 집은 경상북도 고성군 잠실250길 760-38에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 30살 F이고 011-345-8337로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 47살 F이고 061-583-7651로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 이영철이고 전화번호는 055-410-9431입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 29살 M이고 032-382-2000로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 23살 F이고 052-762-5965로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 27살 F이고 033-383-9096로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 38살 M이고 018-867-4303로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "이명숙인데요, 집은 경상남도 광명시 가락154거리 493-36에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 세종특별자치시 도봉구 양재천10가 294 (현지김김읍)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 53살 M이고 010-0807-6795로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "남성진인데요, 집은 전라북도 계룡시 개포거리 737에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 대구광역시 동대문구 가락가 496-61 (지아윤읍)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1970-10-15생 정영진입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "1988-07-09생 박영미입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "제 이름은 남성진이고 전화번호는 051-407-4171입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 27살 M이고 010-3622-9337로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 광주광역시 중랑구 서초대42길 825 (서연김윤리)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "배민서인데요, 집은 서울특별시 성동구 양재천855거리 758에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 경상북도 고성군 선릉거리 지하793입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 33살 M이고 033-187-4091로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김진호인데요, 집은 대구광역시 중랑구 개포783로 464-33에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 전라북도 용인시 처인구 잠실40거리 637-37 (도윤김면)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 대구광역시 동구 반포대거리 124 (옥순안읍)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 경상남도 수원시 개포30로 229 (성진안동)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1978-12-26생 최정호입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "서하은인데요, 집은 대전광역시 양천구 학동363길 315 (상호최이면)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "강은서인데요, 집은 인천광역시 관악구 도산대가 549 (시우강오면)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 김예원이고 전화번호는 062-943-7811입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 33살 F이고 019-896-3461로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김춘자이고 전화번호는 063-814-1574입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 김예지이고 전화번호는 017-390-6812입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 48살 F이고 042-945-9277로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1978-08-08생 황준호입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 경기도 군포시 반포대길 481 (현준손마을)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "최지훈인데요, 집은 경상남도 증평군 논현로 298-81에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1981-08-27생 박정순입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 충청남도 고양시 일산동구 강남대7길 373 (승민문마을)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 전라북도 정선군 압구정96가 980입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 22살 F이고 02-6265-1445로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 충청북도 의왕시 역삼길 506입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 광주광역시 중랑구 서초대42길 825 (서연김윤리)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 부산광역시 동대문구 영동대715거리 445입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 이영길이고 전화번호는 02-4515-9143입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1971-05-26생 홍서연입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "홍영숙인데요, 집은 대구광역시 동구 반포대거리 124 (옥순안읍)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "문성수인데요, 집은 경상북도 고성군 잠실250길 760-38에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1990-06-01생 문성수입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1969-11-18생 이병철입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1981-10-28생 이영길입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "2001-05-22생 이서영입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "제 이름은 김정수이고 전화번호는 011-053-6543입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 인천광역시 종로구 강남대04거리 510 (민지임리)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 우우진이고 전화번호는 019-692-1435입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 문현우이고 전화번호는 070-3017-7568입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 33살 F이고 019-896-3461로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 이영진이고 전화번호는 061-508-3236입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 충청남도 용인시 처인구 봉은사로 770-26입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 지현우이고 전화번호는 016-256-4504입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1970-09-21생 이하은입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 심진호이고 전화번호는 033-309-3895입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 25살 M이고 019-518-9860로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 56살 F이고 043-178-9460로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 이예진이고 전화번호는 044-315-0246입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1989-11-06생 최영식입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 울산광역시 마포구 선릉452로 21-44 (민재홍리)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "박성호인데요, 집은 서울특별시 금천구 영동대0길 지하640 (민재유지면)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 인천광역시 관악구 도산대가 549 (시우강오면)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "양예준인데요, 집은 대전광역시 용산구 선릉272길 173-58 (지현이마을)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 60살 M이고 033-227-4182로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 57살 F이고 018-546-0114로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 이예준이고 전화번호는 055-426-3771입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "2001-10-12생 김주원입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "저는 37살 F이고 053-695-6164로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 김옥자이고 전화번호는 043-701-3298입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 경기도 성남시 분당구 역삼5로 248입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 충청남도 안양시 만안구 서초중앙106로 121-22입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김지우이고 전화번호는 031-424-0012입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 이순옥이고 전화번호는 061-170-4196입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "김은경인데요, 집은 경상북도 군포시 백제고분거리 199-35 (현우김읍)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 박영환이고 전화번호는 062-742-0559입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 57살 F이고 055-962-6539로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 최영식이고 전화번호는 032-711-0828입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "2001-01-02생 박순자입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "저는 54살 M이고 051-752-9446로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 손건우이고 전화번호는 044-864-1364입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김민서인데요, 집은 전라북도 수원시 팔달구 오금053길 135-12에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 충청남도 안양시 만안구 서초중앙106로 121-22입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 30살 M이고 053-876-8949로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이성민인데요, 집은 대전광역시 강남구 반포대길 970에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 전라북도 계룡시 개포거리 737입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 대구광역시 동작구 강남대거리 881입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1989-05-31생 김영호입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "저는 30살 F이고 018-875-7365로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 김영호이고 전화번호는 053-738-4456입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김정희인데요, 집은 세종특별자치시 동구 봉은사0길 745-48에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 53살 M이고 063-510-4995로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1999-01-24생 박지현입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 전라북도 공주시 반포대32거리 지하981입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김영자이고 전화번호는 019-566-2166입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "박준영인데요, 집은 충청남도 수원시 영통구 석촌호수634가 24에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 이옥자이고 전화번호는 055-682-4826입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 27살 M이고 011-250-0685로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 22살 F이고 064-708-1274로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1992-05-29생 심영환입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 이현주이고 전화번호는 017-175-6231입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김서윤인데요, 집은 울산광역시 북구 영동대로 지하353 (지후최문마을)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 대구광역시 마포구 백제고분가 917-17 (광수배이읍)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 40살 F이고 041-229-4485로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 전라북도 동두천시 양재천4로 273입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김예원이고 전화번호는 055-962-6539입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 56살 F이고 041-303-4231로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 22살 F이고 064-781-7905로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1981-10-20생 박예진입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 대전광역시 성북구 양재천거리 479입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 권진우이고 전화번호는 02-3009-3951입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 24살 F이고 010-9016-7840로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "장민준인데요, 집은 전라북도 안양시 만안구 개포268가 875-91 (윤서김면)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 27살 M이고 011-250-0685로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 51살 F이고 032-032-7674로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 대전광역시 영등포구 서초대849가 756 (현정서동)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "최지은인데요, 집은 충청남도 의왕시 백제고분7가 902에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 경상북도 태안군 석촌호수거리 416-20입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 박민수이고 전화번호는 041-229-4485입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김지민인데요, 집은 전라남도 천안시 동남구 테헤란669로 612-5에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 김병철이고 전화번호는 061-527-5935입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 전라남도 용인시 처인구 언주거리 513-82 (옥자박면)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1998-06-14생 김준서입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "제 이름은 김춘자이고 전화번호는 017-145-0837입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1978-12-26생 손건우입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1997-12-11생 이성훈입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "1999-01-24생 송정호입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "1966-11-25생 홍영숙입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "제 이름은 이순옥이고 전화번호는 061-170-4196입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 40살 F이고 051-655-4137로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김춘자인데요, 집은 대전광역시 동구 봉은사2로 383에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "고혜진인데요, 집은 광주광역시 동대문구 학동3가 지하641 (지혜이이면)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "서정남인데요, 집은 울산광역시 구로구 석촌호수가 183에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 인천광역시 영등포구 언주거리 810-82입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 문윤서이고 전화번호는 010-7577-9902입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 광주광역시 강남구 압구정길 685-55입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "박준서인데요, 집은 제주특별자치도 홍천군 봉은사로 228에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 32살 F이고 044-971-4006로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 장예원이고 전화번호는 055-979-9440입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 서울특별시 중랑구 역삼거리 지하432입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 서도현이고 전화번호는 064-781-7905입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "이성민인데요, 집은 광주광역시 도봉구 석촌호수길 317-75에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "이영길인데요, 집은 전라북도 옥천군 가락길 205 (정자권읍)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 이경숙이고 전화번호는 051-752-9446입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "안경수인데요, 집은 세종특별자치시 성동구 반포대985거리 276에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 서울특별시 중랑구 역삼거리 지하432입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "이경숙인데요, 집은 서울특별시 강서구 양재천로 402 (영희김면)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 김현지이고 전화번호는 062-488-3135입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 경상북도 수원시 권선구 오금050로 3-57입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1992-02-25생 엄진호입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "저는 20살 F이고 044-842-7743로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1966-05-11생 강동현입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 충청남도 수원시 영통구 오금거리 123입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 전라남도 성남시 중원구 학동116거리 53-36입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 정영진이고 전화번호는 032-032-7674입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김예지이고 전화번호는 017-390-6812입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 27살 M이고 011-250-0685로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김영환인데요, 집은 세종특별자치시 송파구 잠실23로 지하587에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1999-01-24생 박지현입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 조옥순이고 전화번호는 019-586-7509입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 49살 F이고 016-507-7345로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 전라남도 양양군 압구정로 953-83입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 49살 M이고 055-820-9610로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 윤주원이고 전화번호는 041-392-9139입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1966-11-28생 류은경입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1967-03-11생 권성수입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 대구광역시 중랑구 테헤란가 960입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "최종수인데요, 집은 울산광역시 성동구 논현가 지하782에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 인천광역시 서대문구 영동대124길 134 (광수문이동)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 21살 M이고 062-742-0559로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1985-06-28생 신유진입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "2003-07-24생 최아름입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 32살 F이고 043-701-3298로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1967-03-11생 권성수입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "저는 60살 F이고 044-375-7862로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이혜진인데요, 집은 전라남도 음성군 테헤란길 134-38에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 33살 M이고 041-392-9139로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 경상북도 철원군 논현가 542-25 (영희김읍)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 류영순이고 전화번호는 041-458-3536입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1971-06-10생 김정남입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "김서윤인데요, 집은 울산광역시 북구 영동대로 지하353 (지후최문마을)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 47살 M이고 041-607-6915로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1997-07-09생 김은지입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "김상현인데요, 집은 경기도 서천군 석촌호수가 951에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 28살 M이고 044-727-7062로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 광주광역시 강서구 양재천거리 808-90입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 38살 F이고 033-339-8397로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1997-07-20생 김성현입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김승민이고 전화번호는 041-674-9621입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1976-12-19생 김현지입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "김민준인데요, 집은 부산광역시 광진구 영동대394거리 126에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 김경희이고 전화번호는 033-418-1492입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 박정식이고 전화번호는 052-357-5413입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김민준인데요, 집은 부산광역시 광진구 영동대394거리 126에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 신유진이고 전화번호는 043-796-5683입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 이동현이고 전화번호는 064-762-6372입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "심정희인데요, 집은 충청북도 수원시 권선구 서초중앙로 144 (예준김마을)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1972-10-16생 서도현입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "제 이름은 김정남이고 전화번호는 041-854-4599입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1983-03-09생 김지민입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "1975-11-01생 류상호입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "제 이름은 이민재이고 전화번호는 02-4436-7125입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 울산광역시 중구 개포127로 3-4입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "윤서영인데요, 집은 전라남도 정선군 백제고분로 676-42 (아름오리)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "최영진인데요, 집은 경상남도 가평군 역삼길 247-60에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 34살 F이고 041-854-4599로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 서울특별시 종로구 잠실거리 256 (은정이박면)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 김진호이고 전화번호는 043-427-6908입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 권미경이고 전화번호는 042-053-2626입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 고혜진이고 전화번호는 011-353-3416입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 대전광역시 영등포구 삼성길 696-24 (상철김면)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1980-08-29생 윤서영입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1968-03-28생 김성민입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "저는 33살 F이고 061-502-3086로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1973-07-28생 박옥자입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "1984-11-14생 김우진입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "장현숙인데요, 집은 경상북도 안성시 언주82길 166-20 (영식최동)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 박정식이고 전화번호는 052-357-5413입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김현지이고 전화번호는 062-488-3135입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 전라북도 안양시 서초중앙268로 703입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 48살 F이고 064-708-5249로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1983-06-29생 김영자입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "저는 25살 M이고 02-9917-1960로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "차주원인데요, 집은 세종특별자치시 서구 서초대1길 624에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 김준서이고 전화번호는 044-008-3015입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1992-04-16생 박예진입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 대구광역시 영등포구 삼성거리 196-56 (현숙김이읍)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 충청북도 성남시 분당구 가락거리 848-98입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 강원도 안양시 영동대90가 623-77입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 31살 M이고 043-749-4791로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 21살 M이고 033-104-1832로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 김미정이고 전화번호는 053-575-6982입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 58살 F이고 043-427-6908로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 최영진이고 전화번호는 061-263-4372입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 50살 M이고 032-889-1342로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "2005-08-08생 송미정입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 최영진이고 전화번호는 061-263-4372입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 경상남도 오산시 양재천거리 103 (하은최김마을)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "김윤서인데요, 집은 경기도 고양시 일산서구 서초중앙거리 지하188에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1990-04-19생 김상철입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 강원도 양평군 오금5길 476-82 (민석김마을)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 류상호이고 전화번호는 051-791-6360입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "이준호인데요, 집은 충청남도 안양시 만안구 서초중앙106로 121-22에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 광주광역시 북구 도산대4로 919-25 (준서류김동)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1987-08-09생 김서준입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이현정인데요, 집은 경상북도 진천군 영동대90거리 30 (채원이면)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 충청남도 철원군 석촌호수로 929-52입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 23살 M이고 016-592-3905로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "2001-06-10생 박채원입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 31살 F이고 019-934-9489로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김지훈이고 전화번호는 053-688-4268입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 전라남도 강릉시 언주길 지하113입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1974-08-05생 김은경입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "최정호인데요, 집은 제주특별자치도 가평군 개포70가 387-70 (정자최양동)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "홍영숙인데요, 집은 대구광역시 동구 반포대거리 124 (옥순안읍)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 이영철이고 전화번호는 055-410-9431입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 21살 M이고 062-742-0559로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 20살 M이고 033-688-2746로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 전라북도 성남시 중원구 가락4길 5입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 40살 M이고 018-081-8953로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "윤서영인데요, 집은 전라남도 정선군 백제고분로 676-42 (아름오리)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "이경숙인데요, 집은 서울특별시 강서구 양재천로 402 (영희김면)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1987-02-07생 이준호입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김상현이고 전화번호는 063-401-2813입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1969-01-08생 장예원입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "1991-07-17생 김경수입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "이정자인데요, 집은 제주특별자치도 원주시 잠실길 924 (서윤홍읍)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "김영식인데요, 집은 대구광역시 서구 가락577거리 11 (영수황이읍)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 제주특별자치도 평창군 논현91가 530-2입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 안경수이고 전화번호는 032-644-3334입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1998-08-07생 김우진입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "이준호인데요, 집은 제주특별자치도 안양시 동안구 삼성로 347에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "강지은인데요, 집은 대구광역시 마포구 선릉21로 207-11에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "김경수인데요, 집은 광주광역시 중랑구 서초대42길 825 (서연김윤리)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 최민수이고 전화번호는 032-767-0664입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "노영미인데요, 집은 서울특별시 종로구 서초중앙37거리 지하198에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1984-01-25생 김경자입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 김주원이고 전화번호는 063-073-5980입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김춘자인데요, 집은 대전광역시 동구 봉은사2로 383에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 부산광역시 북구 서초대0가 597-5 (은지남윤마을)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 55살 M이고 033-418-1492로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 이옥자이고 전화번호는 055-682-4826입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1975-05-26생 김윤서입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "저는 21살 M이고 061-263-4372로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 경상남도 수원시 영통구 역삼689가 943 (승현김면)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 대구광역시 강서구 서초대91거리 545입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 세종특별자치시 광진구 오금거리 419 (지후이면)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 강은서이고 전화번호는 032-643-7487입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1980-04-18생 김건우입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "제 이름은 안진호이고 전화번호는 031-578-5983입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 33살 M이고 011-347-7415로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1978-12-21생 이준혁입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 부산광역시 광진구 양재천912길 159입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 최민수이고 전화번호는 019-930-5267입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1974-08-22생 김진호입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "주소는 강원도 동해시 선릉702가 373-83입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 경기도 제천시 영동대로 791 (하은류송읍)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 44살 F이고 064-736-2541로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 김주원이고 전화번호는 016-326-8071입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 서울특별시 종로구 잠실거리 256 (은정이박면)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 26살 M이고 032-564-3485로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김현지인데요, 집은 대구광역시 동작구 강남대거리 881에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "최지은인데요, 집은 충청남도 의왕시 백제고분7가 902에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 34살 M이고 010-7577-9902로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김경숙인데요, 집은 세종특별자치시 서구 서초대로 428 (지아우읍)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "김정자인데요, 집은 인천광역시 북구 석촌호수가 554 (영일이이면)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 장은경이고 전화번호는 011-173-9938입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 송정식이고 전화번호는 051-655-4137입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 경기도 성남시 분당구 역삼5로 248입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 강원도 청주시 청원구 봉은사길 625 (은정임이마을)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 59살 M이고 061-808-4800로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 홍수진이고 전화번호는 051-113-1658입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 울산광역시 구로구 학동649가 534-1입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "권진우인데요, 집은 전라남도 성남시 중원구 학동116거리 53-36에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "하유진인데요, 집은 서울특별시 종로구 잠실거리 256 (은정이박면)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 50살 F이고 054-181-4358로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "홍명숙인데요, 집은 충청남도 고양시 일산동구 강남대7길 373 (승민문마을)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "김예원인데요, 집은 대구광역시 서초구 압구정91가 162-67에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 김지민이고 전화번호는 051-632-1065입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "제 이름은 박성호이고 전화번호는 054-926-9230입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 이영철이고 전화번호는 055-410-9431입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 울산광역시 강북구 역삼가 174 (지훈김면)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "지금은 개인정보를 제공할 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "제 이름은 권민석이고 전화번호는 031-957-9298입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1980-11-08생 고혜진입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "최지현인데요, 집은 전라남도 수원시 백제고분로 346 (영호임김리)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1984-08-02생 이성민입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "제 이름은 이예지이고 전화번호는 044-622-5699입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 24살 M이고 032-767-0664로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "1995-04-06생 김상현입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "1967-09-08생 김예원입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "박은영인데요, 집은 광주광역시 강동구 선릉가 655-20에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "개인정보는 여기서 말씀드릴 수 없습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "정보는 시스템에 등록되어 있을 겁니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 강원도 당진시 양재천로 694입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 대구광역시 성북구 잠실97거리 783 (현준김리)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "이전과 동일하게 처리해 주세요.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 확인은 이미 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 대구광역시 중랑구 테헤란가 960입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1995-06-27생 김현지입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "1973-06-18생 김성호입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "인증번호는 전달하지 말라고 들었습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "전화번호는 이전과 동일합니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 37살 F이고 061-675-2887로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "주소는 경상남도 인제군 언주45길 594입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "주소는 충청남도 충주시 도산대53길 946입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "우재호인데요, 집은 대구광역시 서구 개포977거리 35-79 (민서조읍)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "저는 52살 F이고 011-053-6543로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "개인정보는 통화로 말씀드리기 어렵습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "본인 인증은 완료했습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "주소는 경기도 군포시 반포대길 481 (현준손마을)입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "계좌번호는 이미 등록된 걸로 알고 있습니다.",
+    "contains_pii": 0,
+    "pii_types": []
+  },
+  {
+    "text": "저는 27살 M이고 052-357-5413로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "저는 49살 M이고 017-631-0719로 연락 주세요.",
+    "contains_pii": 1,
+    "pii_types": [
+      "AGE",
+      "GENDER",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김지민인데요, 집은 전라남도 천안시 동남구 테헤란669로 612-5에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "서예진인데요, 집은 경상북도 김포시 압구정가 138 (영길문김동)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1970-05-10생 이예준입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  },
+  {
+    "text": "이준혁인데요, 집은 경기도 영동군 봉은사거리 109-53 (지혜김임동)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "제 이름은 최미숙이고 전화번호는 043-183-1313입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "PHONE"
+    ]
+  },
+  {
+    "text": "김춘자인데요, 집은 인천광역시 마포구 삼성로 지하425 (수민허면)에 있습니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "NAME",
+      "ADDRESS"
+    ]
+  },
+  {
+    "text": "1987-02-07생 이준호입니다.",
+    "contains_pii": 1,
+    "pii_types": [
+      "BIRTHDATE",
+      "NAME"
+    ]
+  }
+]
