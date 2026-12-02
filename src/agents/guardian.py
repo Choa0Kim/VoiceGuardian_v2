@@ -230,6 +230,10 @@ def guardian_node(state: VoiceGuardianState) -> dict:
         else:
             education_message = _fallback_danger_message(evaluation_result)
 
+    # [개인 리팩토링 2026.12] 모델마다 태그를 다르게 쓴다 ('[링크된 기사 1]', '[기사 1]' 등). [LINK_n]으로 맞춘 뒤 치환한다.
+    import re as _re
+    education_message = _re.sub(r"\[(?:LINK_?|링크된\s*기사\s*|관련\s*기사\s*|기사\s*|링크\s*)(\d)\]", r"[LINK_\1]", education_message)
+
     # 3. 🔗 1:1 매칭 태그 치환 (핵심 로직)
     used_indices = set()
     if results:
