@@ -98,7 +98,8 @@ def main() -> None:
             lines.append(f"| API 한 턴 전체 지연 · 롤플레이 {d['roleplay_version']} ({d['llm']}) | p50 {d['p50']:.1f}초 · p95 {d['p95']:.1f}초 "
                          f"(턴 {d['n_turns']}개, 가디언 개입으로 끝난 세션 {d['sessions_ended_early']}개) |")
     lines += ["| 서버 재시작 후 세션 유지 | 통과 (`eval/api/persistence_check.py`: 프로세스를 새로 띄운 뒤 같은 세션 조회 · 다음 턴 진행) |",
-              "| MCP 도구 호출 | 통과 (`eval/api/mcp_check.py`: stdio 클라이언트에서 search_phishing_cases 호출) |", "",
+              "| MCP 도구 호출 | 통과 (`eval/api/mcp_check.py`: stdio 클라이언트에서 search_phishing_cases 호출) |",
+              "| Docker | 통과 (`docker compose up` → `eval/api/http_check.py` step1 → `docker compose restart api` → step2: 재시작 후 같은 세션 조회 · 다음 턴 진행) |", "",
               "턴 지연은 노트북 GPU(RTX 4050 6GB)에서 Ollama가 모델 일부를 CPU로 내리는 상황에 따라 달라져, 통제된 벤치마크가 아니다.", ""]
     (ROOT / "docs").mkdir(exist_ok=True)
     (ROOT / "docs" / "RESULTS.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
